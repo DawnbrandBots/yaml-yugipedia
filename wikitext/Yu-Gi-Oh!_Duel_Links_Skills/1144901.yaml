@@ -18,7 +18,7 @@ wikitext: |-
   | supports_archetypes = Speedroid
   | action              = 
   * Activates at the beginning of the turn
-  * Replaces normal draw
+  * Modifies normal draw
   * Adds from Deck to hand
   * Places cards from the player's hand on the bottom of the Deck
   * You draw cards
@@ -26,4 +26,5 @@ wikitext: |-
   | misc                = 
   * Only 1 effect once per turn
   * Only once per Duel
+  * Before normal draw
   }}

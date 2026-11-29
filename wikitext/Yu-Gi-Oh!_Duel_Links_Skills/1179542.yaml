@@ -10,7 +10,12 @@ wikitext: |-
   | supports = 
   * WIND
   * Normal Monster
+  | action   =
+  * Places cards from the player's Deck on the top of the Deck
+  * Places cards from the player's Graveyard on the top of the Deck
+  * Increases normal draw
   | misc     = 
+  * Before normal draw
   * Only twice per Duel
   * Only thrice per Duel
   }}

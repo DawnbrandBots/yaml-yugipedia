@@ -20,7 +20,8 @@ wikitext: |-
   | supports            = 
   * Normal Monster
   * Level 4
-  | supports_archetypes = 
-  | action              = Replaces normal draw 
-  | misc                = Only once per Duel
+  | action              = Modifies normal draw
+  | misc                =
+  * Before normal draw
+  * Only once per Duel
   }}

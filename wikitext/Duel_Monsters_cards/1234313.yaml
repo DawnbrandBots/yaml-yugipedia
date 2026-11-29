@@ -17,7 +17,7 @@ wikitext: |-
   | property             = Continuous
   | password             = 
   | effect_types         = Condition, Effect, Continuous-like, Trigger-like
-  | text                 = [[Destroy]] this card during your opponent's 2nd [[Standby Phase]] after [[activation]]. [[Activate]] this card when your [[monster]] is targeted for an [[attack]]: Neither battling monster can be [[destroyed by that battle]], also [[banish]] them after [[damage calculation]] until their controller's 2nd Standby Phase. [[Negate]] the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your [[Draw Phase]], instead of conducting your [[normal draw]]: You can [[Add a card|add]] 1 monster from your Deck to your hand.
+  | text                 = [[Destroy]] this card during your opponent's 2nd [[Standby Phase]] after [[activation]]. [[Activate]] this card when your [[monster]] is targeted for an [[attack]]: Neither battling monster can be [[destroyed by that battle]], also [[banish]] them after [[damage calculation]] until their controller's 2nd Standby Phase. [[Negate]] the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your [[Draw Phase]], before you draw: You can give up your [[normal draw]] this turn, and if you do, [[Add a card|add]] 1 monster from your Deck to your hand.
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -38,5 +38,6 @@ wikitext: |-
   * Negates the effects of Effect Monsters
   | attack               = Prevents other cards being destroyed by battle
   | banished             = Banishes battling monster after damage calculation
+  | misc                 = Before normal draw
   | database_id          = 
   }}

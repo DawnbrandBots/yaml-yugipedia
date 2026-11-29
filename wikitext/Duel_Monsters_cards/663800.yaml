@@ -57,6 +57,8 @@ wikitext: |-
   * Adds from Graveyard to hand
   * Returns from Graveyard to Deck for cost
   * You draw cards
-  | misc                  = Only once per turn
+  | misc                  = 
+  * Before normal draw
+  * Only once per turn
   | database_id           = 14804
   }}
