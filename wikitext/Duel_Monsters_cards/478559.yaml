@@ -51,8 +51,10 @@ wikitext: |-
   * Coin toss
   | action          = 
   * Activates upon Special Summon
-  * Activates if you take battle damage
-  * Activates if you take effect damage
+  * Applies effect when you take battle damage
+  * Applies effect when you take effect damage
+  * Applies effect when your opponent takes battle damage
+  * Applies effect when your opponent takes effect damage
   * You draw cards
   * Your opponent draws cards
   | misc            = 
