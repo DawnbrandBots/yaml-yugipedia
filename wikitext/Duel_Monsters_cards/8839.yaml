@@ -26,7 +26,7 @@ wikitext: |-
   | effect_types          = Condition
   | text                  = (This card's name is always treated as "[[Harpie Lady]]".)
   | fr_text               = (Le nom de cette carte est toujours traité comme "Dame Harpie".)
-  | de_text               = (Der Name dieser Karte wird immer als „Harpyie“ behandelt.)
+  | de_text               = (Der Name dieser Karte wird immer als „Harpyie“ behandelt. Diese Karte wird immer als „Harpyien-Dame“-Karte behandelt.)
   | it_text               = (Il nome di questa carta è sempre considerato come "Lady Arpia".)
   | pt_text               = (O nome deste card deve ser sempre considerado como "Lady Harpia".)
   | es_text               = (El nombre de esta carta se trata siempre como "Dama Arpía").
@@ -90,6 +90,7 @@ wikitext: |-
   * Cyber
   * Signature move
   | stat_change           = Name condition
+  | misc                  = Archetype condition
   | database_id           = 5239
   | tcg_speed_duel_status = Unlimited
   }}

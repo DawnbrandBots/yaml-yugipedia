@@ -25,9 +25,9 @@ wikitext: |-
   | password              = 12206212
   | effect_types          = Summoning condition, Summoning condition
   | text                  = Cannot be [[Normal Summon]]ed/[[Normal Set|Set]]. Must first be [[Special Summon]]ed with "[[Elegant Egotist]]".
-  | fr_text               = Ni Invocable Normalement ni Posable Normalement. Doit d'abord être Invoquée Spécialement avec "Égotiste Élégant".
-  | de_text               = Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst mit „Vornehmer Egotist“ als Spezialbeschwörung beschworen werden.
-  | it_text               = Non può essere Evocato Normalmente/Posizionato. Deve prima essere Evocato Specialmente con "Egotista Elegante".
+  | fr_text               = (Cette carte est toujours traitée comme carte "Dame Harpie".)<br />Ni Invocable Normalement ni Posable Normalement. Doit d'abord être Invoquée Spécialement avec "Égotiste Élégant".
+  | de_text               = (Diese Karte wird immer als „Harpyien-Dame“-Karte behandelt.)<br />Kann nicht als Normalbeschwörung beschworen/gesetzt werden. Muss erst durch „Vornehmer Egotist“ als Spezialbeschwörung beschworen werden.
+  | it_text               = (Questa carta viene sempre considerata come una carta "Lady Arpia".)<br />Non può essere Evocato Normalmente/Posizionato. Deve prima essere Evocato Specialmente con "Egotista Elegante".
   | pt_text               = Não pode ser Invocado por Invocação-Normal/Baixado. Primeiro deve ser Invocado por Invocação-Especial com "Egotista Elegante".
   | es_text               = No puede ser Invocado de Modo Normal/Colocado. Debe ser primero Invocado de Modo Especial con "Egotista Elegante".
   | ja_text               = このカードは通常召喚できない。「万華鏡－華麗なる分身－」の効果で特殊召喚できる。
@@ -138,7 +138,9 @@ wikitext: |-
   * Cannot be Normal Summoned
   * Cannot be Normal Set
   * Special Summon-only monster
-  | misc                  = Special Summon Monster
+  | misc                  = 
+  * Archetype condition
+  * Special Summon Monster
   | tcg_speed_duel_status = Unlimited
   | database_id           = 4069
   }}

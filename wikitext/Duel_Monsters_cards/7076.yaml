@@ -24,7 +24,7 @@ wikitext: |-
   | effect_types          = Condition, Continuous
   | text                  = (This card's name is always treated as "[[Harpie Lady]]".)<br />[[Negate]] the [[effect]]s of [[Flip monster]]s this card [[Destroyed by battle|destroys by battle]].
   | fr_text               = (Cette carte est toujours traitée comme "Dame Harpie".)<br />Annulez les effets des monstres Flip que cette carte détruit au combat.
-  | de_text               = (Diese Karte wird immer als „Harpyie“ behandelt.)<br />Annulliere die Effekte von Flippmonstern, die diese Karte durch Kampf zerstört.
+  | de_text               = (Der Name dieser Karte wird immer als „Harpyie“ behandelt. Diese Karte wird immer als „Harpyien-Dame“-Karte behandelt.)<br />Annulliere die Effekte von Flippmonstern, die diese Karte durch Kampf zerstört.
   | it_text               = (Questa carta viene sempre considerata come "Lady Arpia".)<br />Annulla gli effetti dei mostri Scoperta che questa carta distrugge in battaglia.
   | pt_text               = (Este card deve ser sempre considerado como "Lady Harpia".)<br />Negue os efeitos dos monstros de Virar que este card destruir em batalha.
   | es_text               = (Esta carta se trata siempre como "Dama Arpía").<br />Niega los efectos de monstruos de Volteo que esta carta destruya en batalla.
@@ -103,6 +103,7 @@ wikitext: |-
   | related_to_archseries = Harpie Lady Sisters (archetype)
   | stat_change           = Name condition
   | m/s/t                 = Negates the effects of your opponent's Effect Monsters
+  | misc                  = Archetype condition
   | tcg_speed_duel_status = Unlimited
   | database_id           = 6187
   }}

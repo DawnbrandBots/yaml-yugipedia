@@ -23,7 +23,7 @@ wikitext: |-
   | effect_types          = Condition, Continuous
   | text                  = (This card's name is always treated as "[[Harpie Lady]]".)<br />All [[WIND]] [[monster]]s on the [[field]] gain 300 [[ATK]].
   | fr_text               = (Cette carte est toujours traitée comme "Dame Harpie".)<br />Tous les monstres VENT gagnent 300 ATK.
-  | de_text               = (Diese Karte wird immer als „Harpyie“ behandelt.)<br />Alle WIND Monster erhalten 300 ATK.
+  | de_text               = (Der Name dieser Karte wird immer als „Harpyie“ behandelt. Diese Karte wird immer als „Harpyien-Dame“-Karte behandelt.)<br />Alle WIND Monster erhalten 300 ATK.
   | it_text               = (Questa carta viene sempre considerata come "Lady Arpia".)<br />Tutti i mostri VENTO guadagnano 300 ATK.
   | pt_text               = (Este card deve ser sempre considerado como "Lady Harpia".)<br />Todos os monstros de VENTO ganham 300 de ATK.
   | es_text               = (Esta carta se trata siempre como "Dama Arpía").<br />Todos los monstruos de VIENTO ganan 300 ATK.
@@ -112,6 +112,7 @@ wikitext: |-
   | stat_change           = 
   * Name condition
   * All monsters gains ATK
+  | misc                  = Archetype condition
   | tcg_speed_duel_status = Unlimited
   | database_id           = 6186
   }}
