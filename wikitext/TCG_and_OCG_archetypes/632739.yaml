@@ -31,7 +31,7 @@ wikitext: |-
   * [[Yu-Gi-Oh! OCG Structures Volume 13 promotional card]]
   }}
 
-  "'''Unchained'''" ({{Ruby|破|は}}{{Ruby|械|かい}} ''Hakai'') is an [[archetype]] introduced in ''[[Chaos Impact]]'', made up of [[FIRE]], [[WATER]] and [[DARK]] [[Attribute]] [[Fiend]] monsters and centered around destroying cards for benefits, usually summoning monsters.
+  "'''Unchained'''" ({{Ruby|破|は}}{{Ruby|械|かい}} ''Hakai'') is an [[archetype]] introduced in ''[[Chaos Impact]]'', made up of [[FIRE]], [[WATER]] and [[DARK]] [[Attribute]] [[Fiend]] monsters and centered around destroying cards for benefits, usually summoning monsters and link summoning, notably using opponent's monsters.
 
   ==Lore==
   <blockquote>
@@ -57,27 +57,38 @@ wikitext: |-
   Some of the archetype's monster names in Chinese use Sanskrit-styled transliteration characters, as opposed to more common transliteration characters.
 
   ==Design==
-  "Unchained" monsters encompass three broad designs:
+  "Unchained" monsters encompass four broad designs:
   * "Unchained Twins": Consisting of "[[Unchained Twins - Rakea|Rakea]]", "[[Unchained Twins - Aruha|Aruha]]", and "[[Unchained Twins - Sarama|Sarama]]", they represent the projection copies of the sorcerer described in the archetype's lore. They have the appearance of children wearing loose-fitting traditional Japanese garments, with long, unkempt hair. "Rakea" and "Aruha" are also both restrained with shackles, and are color-coded with blue and red respectively, while "Sarama" is not and is color-coded with purple.
   ** The names of "Rakea"　(「ラキア」, ''rakia'')  and "Aruha" (「アルハ」, ''aruha'') are based on the kun'yomi reading of the name of famous Japanese onmyōji [[wikipedia:Abe no Seimei|Abe no Seimei]] (Japanese: 安倍晴明), ''"haru akira"''; inverting ''"haru akira"'' produces ''"rakia ruha"'', which can be split into "rakia" and "aruha".
-  * "[[Unchained Soul]]": Consisting of "[[Unchained Soul of Disaster|Disaster]]", "[[Unchained Soul of Rage|Rage]]", "[[Unchained Soul of Anguish|Anguish]]", and "[[Unchained Abomination]]", they represent the Shikigami of the sorcerer and its powered-up forms. It takes the form of a shackled dog-like spirit, and is variously color-coded with blue, red, and purple.
+  * "[[Unchained Soul]]": Consisting of "[[Unchained Soul of Sharvara|Sharvara]]", "[[Unchained Soul of Shyama|Shyama]]", "[[Unchained Soul of Disaster|Disaster]]", "[[Unchained Soul of Rage|Rage]]", "[[Unchained Soul of Abominable Rage|Abominable Rage]]", "[[Unchained Soul of Anguish|Anguish]]", and "[[Unchained Abomination]]", they represent the Shikigami of the sorcerer and its powered-up forms. It takes the form of a shackled dog-like spirit, and is variously color-coded with blue, red, and purple.
   ** The Japanese names of "Rage" and "Anguish" are "Ragia" and "Aruba". They are both are modified versions of the names of "Rakea" and "Aruha", with their middle syllable becoming voiced.
   ** The Japanese name of "Unchained Abomination", "Raigou", is likely a reference to the [[wikipedia:Raig%C5%8D|Raigō]] concept in Japanese Buddhism.
-  * "[[Abominable Unchained Soul]]": This monster represents the imprisoned sorcerer as described in the lore.
+  * "[[Abominable Unchained Soul]]", "[[Unchained Soul Lord of Yama]]", "[[Unchained Firelord of Yama]]": Those monsters represents the imprisoned sorcerer as described in the lore.
+  * "Unchained Oni": Consisting of "[[Unchained Oni of Shyma|Shyma]]", "[[Unchained Oni of Shara|Shara]]", they look like humanoïd versions of respectively Shyama and Sharvara
+
   ==Playing style==
   The "Unchained" theme primarily focuses on [[Destroy|destruction]], either as a condition to a trigger effect, or as a part of their card effects. Secondarily, the archetype's "[[Unchained Soul]]" sub-theme focuses on using the opponent's monsters as Link Materials to Link Summon.
 
-  Almost all members of the archetype have some form of [[floater|float]]ing [[Trigger Effect]] (or equivalent) that activates after the card is destroyed on the field by [[battle]] or by [[card effect]]. These floating effects give the archetype an extreme level of resilience against battle and effect destruction, and the deck's overall game plan revolves around them; the deck uses these floating effects to Special Summon monsters from the Deck, recover GY resources, and even generate card advantage.
+  Almost all members of the archetype have some form of [[floater|float]]ing [[Trigger Effect]] (or equivalent) that activates after the card is destroyed on the field by [[battle]] or by [[card effect]]. These floating effects give the archetype an extreme level of resilience against battle and effect destruction, and the deck's overall game plan revolves around them; the deck uses these floating effects to Special Summon monsters from the Deck, recover GY resources, and even generate card advantage. Additionally, the deck have other GY trigger effect when a card is destroyed
   {| class="wikitable" style=" text-align: center"
   ! colspan = 2 | Unchained
-  ! Float effect summary
+  ! Destruction triggered effect summary
   |-
   ! Unchained Twins
   | [[Unchained Twins - Rakea|Rakea]]<br/>[[Unchained Twins - Aruha|Aruha]]<br/>[[Unchained Twins - Sarama|Sarama]]
-  | If destroyed{{efn|Except if they are destroyed by the card effect of another copy of themselves.}}: Special Summon 1 different "Unchained" monster from Hand/Deck.
+  | rowspan = 2 | If destroyed{{efn|Except if they are destroyed by the card effect of another copy of themselves.}}: Special Summon 1 different "Unchained" monster from Hand/Deck.
   |-
-  ! rowspan = 3 | Unchained Soul
-  | [[Abominable Unchained Soul|Abominable Soul]]
+  ! rowspan = 2 | Unchained Oni
+  | [[Unchained Oni of Shyma|Shyma]]
+  |-
+  | [[Unchained Oni of Shara|Shara]]
+  | If a card is destroyed {{efn|Except if they are destroyed by this card effect or another copy of Shara}}: Add it to hand or Special Summon this card.
+  |-
+  ! rowspan = 5 | Unchained Soul
+  | [[Unchained Soul of Sharvara|Sharvara]]
+  | If send to GY: Set an "Unchained" Spell/Trap from Deck.
+  |-
+  | [[Abominable Unchained Soul|Abominable]]
   | If destroyed: Special Summon this card from GY in the End Phase.{{efn|Place it on the bottom of the Deck when it leaves the field.}}
   |-
   | [[Unchained Soul of Disaster|Disaster]]
@@ -86,8 +97,14 @@ wikitext: |-
   | [[Unchained Soul of Rage|Rage]]<br/>[[Unchained Soul of Anguish|Anguish]]
   | If destroyed: Add 1 different Fiend monster from GY to hand.
   |-
+  | [[Unchained Soul Lord of Yama|Lord of Yama]]
+  | If a card you control is destroyed: Special Summon a Fiend monster from GY/Hand
+  |- 
+  | colspan = 2 | [[Unchained Zealot - Kamra]]
+  | If destroyed: Destroy all monsters on the field
+  |-
   ! Spell/Traps
-  | [[Abomination's Prison|Prison]]<br/>[[Wailing of the Unchained Souls|Wailing]]<br/>[[Escape of the Unchained|Escape]]<br/>[[Abominable Chamber of the Unchained|Chamber]]
+  | [[Abomination's Prison|Prison]]<br/>[[Wailing of the Unchained Souls|Wailing]]<br/>[[Escape of the Unchained|Escape]]<br/>[[Abominable Chamber of the Unchained|Chamber]]<br/>[[Unchained Hunger|Hunger]]
   | If destroyed{{efn|Must be destroyed while Set, by a card effect.}}: Special Summon 1 "Unchained" monster from Deck.
   |}
   The "Unchained Twins" low-level Main Deck monsters have effects focusing on triggering the floating effects of other "Unchained" cards. "[[Unchained Twins - Aruha|Aruha]]" can Special Summon itself from the hand by destroying 1 friendly card, "[[Unchained Twins - Rakea|Rakea]]" can destroy 1 friendly card as a [[Quick Effect]], and "[[Unchained Twins - Sarama|Sarama]]" can set 1 "Unchained" card from the GY onto the field, and then destroy 1 friendly card. While the former two's effects are card advantage neutral, "Sarama"'s effect grants a +1 in card advantage (if the floating effect of the cards they destroy successfully resolves).
@@ -139,7 +156,8 @@ wikitext: |-
   * [[Diabellstar Vengeance]]
   * [[Diabrocken the Ominous Specter]]
   * [[Dipsea Fiend]]
-  * [[Evil Lord - Zorc]]
+  * [[Evil Dark Lord - Zorc]]
+  * [[Fabled Lurrie]]
   * [[Fiendish Rhino Warrior]]
   * [[Fiendsmith Engraver]]
   * [[Infernity Doom Slinger]]
@@ -148,7 +166,9 @@ wikitext: |-
   * [[Metal Illusionist]]
   ** [[Metalzoa X]]
   ** [[Red-Eyes Black Fullmetal Dragon]]
+  * [[Radian, the Multidimensional Kaiju]]
   * [[Queen of the Blazing Domain]]
+  * [[Santa Claws]]
   * [[Tour Guide From the Underworld]]
   * [[Zoa the Fiendish Beast]]
   |tuner monsters =
@@ -191,6 +211,7 @@ wikitext: |-
   * [[Muckraker From the Underworld]]
   |normal spells =
   * [[Abomination's Prison]]
+  * [[Conviction of the Unchained]]
   * [[Doll Hammer]]
   * [[Incoming Machine!]]
   * [[Infernal Punisher]]
