@@ -13,9 +13,11 @@ wikitext: |-
   | ko_rr_name            = 
   | sc_name               = 黑色混元之魔术师 黑暗混沌
   | image                 = 
-  1; MagicianofDarkChaosBlackChaos-CORI-EN-ScR-1E.png
-  2; MagicianofDarkChaosBlackChaos-CORI-EN-UR-1E.png
-  | current_image         = 1
+  1; MagicianofDarkChaosBlackChaos-CORI-JP-UR.png      ; MagicianofDarkChaosBlackChaos-MADU-JP-VG-artwork.png
+  2; MagicianofDarkChaosBlackChaos-CORI-JP-PScR.png    ; MagicianofDarkChaosBlackChaos-MADU-JP-VG-EA.png
+  1.1; MagicianofDarkChaosBlackChaos-CORI-EN-ScR-1E.png; MagicianofDarkChaosBlackChaos-MADU-EN-VG-artwork.png
+  2.1; MagicianofDarkChaosBlackChaos-CORI-EN-UR-1E.png ; MagicianofDarkChaosBlackChaos-MADU-EN-VG-EA.png
+  | current_image         = 1.1
   | attribute             = DARK
   | types                 = Spellcaster / Ritual / Effect
   | level                 = 8
@@ -72,4 +74,5 @@ wikitext: |-
   * Banishes face-down
   | misc                  = Only once per turn
   | database_id           = 22976
+  <!-- overframe = 23033 -->
   }}
