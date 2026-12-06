@@ -16,14 +16,14 @@ wikitext: |-
   | ko_name               = 
   | ko_rr_name            = 
   | sc_name               = 
-  | image                 = EndymiontheLordofMagistus-CH03-JP-OP.png
+  | image                 = EndymiontheLordofMagistus-CH03-JP-SR.png
   | attribute             = DARK
   | types                 = Spellcaster / Pendulum / Effect
   | level                 = 7
   | pendulum_scale        = 9
   | atk                   = 2700
   | def                   = 1700
-  | password              = 
+  | password              = 54331123
   | pendulum_effect_types = Continuous-like, Ignition-like, Condition
   | effect_types          = Summoning condition, Summoning condition, Condition, Continuous, Trigger
   | pendulum_effect       = Each time a [[Spell Card]] is [[activate]]d, place 1 [[Spell Counter]] on this card when it [[resolve]]s. During your [[Main Phase]]: You can [[destroy]] this card, and if you do, [[Add a card|add]] 1 "[[Magistus]]" or "[[Endymion]]" [[monster]] from your [[Main Deck|Deck]] to your [[hand]], except a [[Level]] 7 monster. You can only use this effect of "Endymion, the Lord of Magistus" [[once per turn]].
@@ -38,8 +38,8 @@ wikitext: |-
   | pt_text               = 
   | es_pendulum_effect    = 
   | es_text               = 
-  | ja_pendulum_effect    = 
-  | ja_text               = 
+  | ja_pendulum_effect    = このカード名の②のＰ効果は１ターンに１度しか使用できない。①：自分か相手が魔法カードを発動する度に、このカードに魔力カウンターを１つ置く。②：自分メインフェイズに発動できる。このカードを破壊し、デッキからレベル７以外の、「マギストス」モンスターか「エンディミオン」モンスター１体を手札に加える。
+  | ja_text               = このカードは通常召喚できない。「聖魔の賢王エンディミオン」は１ターンに１度、自分フィールドの表側表示の魔法カード１枚を除外した場合のみ手札・ＥＸデッキから特殊召喚できる。①：装備カードを装備しているこのカードは戦闘・効果では破壊されない。②：このカードが攻撃したダメージステップ終了時、自分フィールドの表側表示の魔法カード１枚を除外するか、自分フィールドの魔力カウンターを３つ取り除いて発動できる。このカードの攻撃力は５００アップし、続けて攻撃できる。
   | ko_pendulum_effect    = 
   | ko_text               = 
   | sc_pendulum_effect    = 
@@ -77,5 +77,5 @@ wikitext: |-
   * Banishes from field for Summon
   * Banishes from field for cost
   | misc                  = Only once per turn
-  | database_id           = 
+  | database_id           = 24077
   }}
