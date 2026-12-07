@@ -9,9 +9,11 @@ wikitext: |-
   | ja_image           = SpellTransfer-JP-Anime-DM.png
   | card_type          = Spell
   | property           = Normal
-  | text               = [[Activate]] only during a [[turn]] your opponent activates a [[Spell Card]]. [[Negate]] its [[Card effect|effect]] and activate this card's effect as the negated effect.
+  | effect_types       = Activation requirement, Effect
+  | text               = [[Activate]] when your opponent uses a [[Spell Card]]! Transfer its [[effect]]. You can [[Draw a card|draw]] 1 card from your [[Main Deck|Deck]].
+  | ja_text            = 相手が魔法カードを使った時に発動！<br/>その効果を移し替える。<br/>カードをデッキの上から１枚引くことができる。
   | appears_in_dm      = 071
   | decks              = Umbra
-  | m/s/t              = Negates the effects of your opponent's Spell Cards
-  | action             = Resolves as another card's effect
+  | action             = You draw cards
+  | m/s/t              = Changes the targets of Spell Cards
   }}

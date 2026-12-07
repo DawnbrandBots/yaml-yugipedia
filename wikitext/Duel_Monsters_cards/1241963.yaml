@@ -18,8 +18,8 @@ wikitext: |-
   | card_type             = Spell
   | property              = Quick-Play
   | password              = 
-  | effect_types          = 
-  | text                  = 
+  | effect_types          = Effect, Ignition-like, Condition
+  | text                  = If you [[control]] "[[Slifer the Sky Dragon]]": [[Draw a card|Draw]] 2 cards. During your [[Main Phase]]: You can [[banish]] this card from your [[GY]]; [[Add a card|add]] 1 [[Spell]]/[[Trap]] that mentions "Slifer the Sky Dragon" from your Deck to your hand. You can only use 1 "Counterattack Hand" effect per turn, and only once that turn.
   | fr_text               = 
   | de_text               = 
   | it_text               = 
@@ -30,5 +30,7 @@ wikitext: |-
   | sc_text               = 
   | jp_sets               = 
   VP26-JP005; The God of Osiris Pack; Ultra Rare
+  | mentions              = Slifer the Sky Dragon
+  | archseries            = Slifer (series)
   | database_id           = 
   }}
