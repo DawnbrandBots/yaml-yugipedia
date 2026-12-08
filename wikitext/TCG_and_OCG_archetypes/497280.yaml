@@ -29,10 +29,15 @@ wikitext: |-
 
   == Members ==
   '''"Bonding" Spell/Trap cards'''
-  {| class="wikitable"
-  ! Bonding !! [[Cost]] !! [[Summon]]ed monster !! Origin
+  {| class="wikitable sortable"
+  ! rowspan="2" | Bonding
+  ! colspan="2" | Monster
+  ! rowspan="2" | Origin
   |-
-  | [[Bonding - D2O|D2O]] || 2 [[Duoterion]]s +<br />1 [[Oxygeddon]] || [[Water Dragon]] /<br/>[[Water Dragon Cluster]] || [[wikipedia:Heavy water|Heavy water]]
+  ! [[Cost]]
+  ! [[Summon]]ed
+  |-
+  | [[Bonding - D2O|D2O]] || 2 [[Duoterion]]s +<br />1 [[Oxygeddon]] || [[Water Dragon]]<br />[[Water Dragon Cluster]] || [[wikipedia:Heavy water|Heavy water]]
   |-
   | [[Bonding - DHO|DHO]] || 1 [[Duoterion]] +<br />1 [[Hydrogeddon]] +<br />1 [[Oxygeddon]] || [[Water Dragon Cluster]] || [[wikipedia:Semiheavy water|Semiheavy water]]
   |-
@@ -40,6 +45,7 @@ wikitext: |-
   |-
   | [[Magnet Bonding|Magnet]] || [[Fusion Material]] || [[Rock]] [[Fusion Monster]] || [[wikipedia:Magnet|Magnet]]
   |}
+
   '''"Chemical" monsters'''
   {| class="wikitable sortable"
   ! Card !! Origin
