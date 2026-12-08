@@ -17,8 +17,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
       - run: pip install guarddog
       - run: guarddog pypi verify src/requirements.txt --output-format sarif --exclude-rules repository_integrity_mismatch > guarddog.sarif
       - uses: github/codeql-action/upload-sarif@v4
@@ -33,8 +31,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
       - run: pip install ruff
       - run: ruff format --check src
       - run: ruff check --output-format=github src

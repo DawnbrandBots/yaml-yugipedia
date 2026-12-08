@@ -22,7 +22,6 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
           cache: pip
       - run: pip install -r src/requirements.txt
       # https://docs.github.com/en/rest/actions/workflow-runs#list-workflow-runs-for-a-repository
