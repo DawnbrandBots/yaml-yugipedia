@@ -118,11 +118,13 @@ wikitext: |-
   * Only gain effects if they were Special Summoned by the effects of their lower-Level counterparts.
   <!--Sorted by rough order of release-->
   {| class="wikitable" style="text-align: center"
-  ! Archetype/Series
-  ! Levels
-  ! Level Up Effect requirements
-  ! High-Level Summon conditions
-  ! High-Level Effect conditions
+  ! rowspan="2" | Archetype/Series
+  ! rowspan="2" | Levels
+  ! rowspan="2" | Level Up Effect requirements
+  ! colspan="2" | High-Level conditions
+  |-
+  ! Summon
+  ! Effect
   |-
   | [[Allure Queen]]
   | [[Allure Queen LV3|LV3]], [[Allure Queen LV5|LV5]], [[Allure Queen LV7|LV7]]
