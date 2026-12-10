@@ -1,67 +1,68 @@
 title: Infernity Necromancer
 wikitext: |-
   {{CardTable2
-  | fr_name             = Nécromancien Enfernité
-  | de_name             = Ewig infernaler Totenbeschwörer
-  | it_name             = Necromante Demoneterno
-  | pt_name             = Necromante Inférnico
-  | es_name             = Nigromante Inférnico
-  | ja_name             = インフェルニティ・ネクロマンサー
-  | romaji_name         = Inferuniti Nekuromansā
-  | ko_name             = 인페르니티 네크로맨서
-  | image               = InfernityNecromancer-MAMO-EN-UR-1E.png
-  | attribute           = DARK
-  | types               = Fiend / Effect
-  | level               = 3
-  | atk                 = 0
-  | def                 = 2000
-  | password            = 56209279
-  | effect_types        = Trigger, Ignition
-  | text                = If this card is [[Normal Summon]]ed: Change this card to [[Defense Position]]. [[Once per turn]], if you have no cards in your [[hand]]: You can [[target]] 1 "[[Infernity]]" [[monster]] in your [[GY]], except "Infernity Necromancer"; [[Special Summon]] it.
-  | fr_text             = Si cette carte est Invoquée Normalement : changez cette carte en Position de Défense. Une fois par tour, si vous n'avez aucune carte dans votre main : vous pouvez cibler 1 monstre "Enfernité" ("Nécromancien Enfernité" exclu) dans votre Cimetière ; Invoquez-le Spécialement.
-  | de_text             = Falls diese Karte als Normalbeschwörung beschworen wird: Ändere diese Karte in die Verteidigungsposition. Einmal pro Spielzug, falls du keine Karten in deiner Hand hast: Du kannst 1 „Ewig infernal“-Monster in deinem Friedhof wählen, außer „Ewig infernaler Totenbeschwörer“; beschwöre es als Spezialbeschwörung.
-  | it_text             = Se questa carta viene Evocata Normalmente: metti questa carta in Posizione di Difesa. Una volta per turno, se non hai nessuna carta nella tua mano: puoi scegliere come bersaglio 1 mostro "Demoneterno" nel tuo Cimitero, eccetto "Necromante Demoneterno"; Evocalo Specialmente.
-  | pt_text             = Se este card for Invocado por Invocação-Normal: coloque este card em Posição de Defesa. Uma vez por turno, se você não tiver cards na sua mão: você pode escolher 1 monstro "Inférnico(a)" no seu Cemitério, exceto "Necromante Inférnico"; Invoque-o por Invocação-Especial.
-  | es_text             = Si esta carta es Invocada de Modo Normal: cambia esta carta a Posición de Defensa. Una vez por turno, si no tienes cartas en tu mano: puedes seleccionar 1 monstruo "Inférnico/a" en tu Cementerio, excepto "Nigromante Inférnico"; Invócalo de Modo Especial.
-  | ja_text             = ①：このカードが召喚した場合に発動する。このカードを守備表示にする。②：１ターンに１度、自分の手札が０枚の場合、「インフェルニティ・ネクロマンサー」以外の自分の墓地の「インフェルニティ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。
-  | ko_text             = ①: 이 카드를 일반 소환했을 경우에 발동한다. 이 카드를 수비 표시로 한다. ②: 1턴에 1번, 자신의 패가 0장일 경우, "인페르니티 네크로맨서" 이외의 자신 묘지의 "인페르니티" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다.
-  | en_sets             = 
+  | fr_name               = Nécromancien Enfernité
+  | de_name               = Ewig infernaler Totenbeschwörer
+  | it_name               = Necromante Demoneterno
+  | pt_name               = Necromante Inférnico
+  | es_name               = Nigromante Inférnico
+  | ja_name               = インフェルニティ・ネクロマンサー
+  | romaji_name           = Inferuniti Nekuromansā
+  | ko_name               = 인페르니티 네크로맨서
+  | image                 = InfernityNecromancer-MAMO-EN-UR-1E.png
+  | attribute             = DARK
+  | types                 = Fiend / Effect
+  | level                 = 3
+  | atk                   = 0
+  | def                   = 2000
+  | password              = 56209279
+  | effect_types          = Trigger, Ignition
+  | text                  = If this card is [[Normal Summon]]ed: Change this card to [[Defense Position]]. [[Once per turn]], if you have no cards in your [[hand]]: You can [[target]] 1 "[[Infernity]]" [[monster]] in your [[GY]], except "Infernity Necromancer"; [[Special Summon]] it.
+  | fr_text               = Si cette carte est Invoquée Normalement : changez cette carte en Position de Défense. Une fois par tour, si vous n'avez aucune carte dans votre main : vous pouvez cibler 1 monstre "Enfernité" ("Nécromancien Enfernité" exclu) dans votre Cimetière ; Invoquez-le Spécialement.
+  | de_text               = Falls diese Karte als Normalbeschwörung beschworen wird: Ändere diese Karte in die Verteidigungsposition. Einmal pro Spielzug, falls du keine Karten in deiner Hand hast: Du kannst 1 „Ewig infernal“-Monster in deinem Friedhof wählen, außer „Ewig infernaler Totenbeschwörer“; beschwöre es als Spezialbeschwörung.
+  | it_text               = Se questa carta viene Evocata Normalmente: metti questa carta in Posizione di Difesa. Una volta per turno, se non hai nessuna carta nella tua mano: puoi scegliere come bersaglio 1 mostro "Demoneterno" nel tuo Cimitero, eccetto "Necromante Demoneterno"; Evocalo Specialmente.
+  | pt_text               = Se este card for Invocado por Invocação-Normal: coloque este card em Posição de Defesa. Uma vez por turno, se você não tiver cards na sua mão: você pode escolher 1 monstro "Inférnico(a)" no seu Cemitério, exceto "Necromante Inférnico"; Invoque-o por Invocação-Especial.
+  | es_text               = Si esta carta es Invocada de Modo Normal: cambia esta carta a Posición de Defensa. Una vez por turno, si no tienes cartas en tu mano: puedes seleccionar 1 monstruo "Inférnico/a" en tu Cementerio, excepto "Nigromante Inférnico"; Invócalo de Modo Especial.
+  | ja_text               = ①：このカードが召喚した場合に発動する。このカードを守備表示にする。②：１ターンに１度、自分の手札が０枚の場合、「インフェルニティ・ネクロマンサー」以外の自分の墓地の「インフェルニティ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。
+  | ko_text               = ①: 이 카드를 일반 소환했을 경우에 발동한다. 이 카드를 수비 표시로 한다. ②: 1턴에 1번, 자신의 패가 0장일 경우, "인페르니티 네크로맨서" 이외의 자신 묘지의 "인페르니티" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다.
+  | en_sets               = 
   SOVR-EN008; Stardust Overdrive; Common
   MAMO-EN041; Magnificent Monsters; Ultra Rare
-  | na_sets             = 
+  | na_sets               = 
   DT04-EN052; Duel Terminal 4; Duel Terminal Normal Parallel Rare
-  | fr_sets             = 
+  | fr_sets               = 
   SOVR-FR008; Stardust Overdrive; Common
   MAMO-FR041; Magnificent Monsters; Ultra Rare
-  | de_sets             = 
+  | de_sets               = 
   SOVR-DE008; Stardust Overdrive; Common
   MAMO-DE041; Magnificent Monsters; Ultra Rare
-  | it_sets             = 
+  | it_sets               = 
   SOVR-IT008; Stardust Overdrive; Common
   MAMO-IT041; Magnificent Monsters; Ultra Rare
-  | pt_sets             = 
+  | pt_sets               = 
   OP14-PT032; OTS Tournament Pack 14; Common
   MAMO-PT041; Magnificent Monsters; Ultra Rare
-  | sp_sets             = 
+  | sp_sets               = 
   SOVR-SP008; Stardust Overdrive; Common
   MAMO-SP041; Magnificent Monsters; Ultra Rare
-  | jp_sets             = 
+  | jp_sets               = 
   SOVR-JP008; Stardust Overdrive; Common
   DT08-JP002; Duel Terminal - Pulse of the Trishula!!; Duel Terminal Normal Parallel Rare
   DE04-JP046; Duelist Edition Volume 4; Rare
   LOCR-JP052; Limit Over Collection: The Rivals; Super Rare, Secret Rare, Collector's Rare, Prismatic Secret Rare
-  | kr_sets             = 
+  | kr_sets               = 
   SOVR-KR008; Stardust Overdrive; Common
   AE02-KR009; Advanced Event Pack 2013 Vol.2; Super Rare
   LOCR-KR052; Limit Over Collection: The Rivals; Super Rare, Secret Rare, Collector's Rare, Prismatic Secret Rare
-  | archseries          = Infernity
-  | supports_archetypes = Infernity
-  | action              = 
+  | archseries            = Infernity
+  | supports_archetypes   = Infernity
+  | related_to_archseries = Satisfaction
+  | action                = 
   * Activates upon Normal Summon
   * Changes own battle position
-  | summoning           = Special Summons from your Graveyard
-  | misc                = 
+  | summoning             = Special Summons from your Graveyard
+  | misc                  = 
   * Limited activations
   * Requires having no cards in hand
-  | database_id         = 8443
+  | database_id           = 8443
   }}
