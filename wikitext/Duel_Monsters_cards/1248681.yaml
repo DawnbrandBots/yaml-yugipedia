@@ -33,7 +33,20 @@ wikitext: |-
   | mentions             =
   * Piña Planet
   * Happiña Token
+  | supports             = Illusion
   | archseries           = Piña
   | supports_archetypes  = Piña
+  | anti-supports_archetypes = Piña
+  | action               = 
+  * Adds from Deck to hand
+  * You draw cards
+  * Your opponent draws cards
+  | stat_change          = Your monsters gain ATK
+  | misc                 = 
+  * Limited activations
+  * Requires control of specific Type
+  * Requires control of specific archetype
+  * Requires control of specific card
+  * Only once per turn
   | database_id          = 
   }}

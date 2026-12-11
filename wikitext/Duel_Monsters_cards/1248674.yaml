@@ -22,7 +22,7 @@ wikitext: |-
   | atk                   = 2800
   | def                   = 0
   | password              = 
-  | materials             = 
+  | materials             = 1 Tuner + 1 or more non-Tuner monsters
   | pendulum_effect_types = Condition, Continuous-like, Ignition-like
   | effect_types          = Trigger, Quick, Condition
   | pendulum_effect       = Gains these [[effect]]s based on the number of "[[Happiña Token]]s" on the [[field]].<br />● 3+: "[[Piña]]" [[Effect Monster]]s you [[control]] are [[unaffected]] by your opponent's [[activate]]d [[effect]]s, unless they [[target]] them.<br />● 5+: [[Once per turn]]: You can target up to 2 cards on the field; [[destroy]] them.
@@ -45,7 +45,33 @@ wikitext: |-
   | sc_text               = 
   | jp_sets               = 
   PASO-JP039; Pride and Soul; Rare
+  | mentions              = Happiña Token
+  | supports              = Monster Token
   | archseries            = Piña
   | supports_archetypes   = Piña
+  | action                = 
+  * Activates upon Synchro Summon
+  * Adds from Deck to hand
+  * Tributes for cost
+  * Goes to Pendulum Zone
+  | m/s/t                 = 
+  * Unaffected by the opponent's card effects
+  * Unaffected by activated card effects
+  * Destroys Monster Cards
+  * Destroys Spell Cards
+  * Destroys Trap Cards
+  * Destroys negated Summons
+  | summoning             = 
+  * Does not require specific Synchro Materials
+  * 1 or more non-Tuner Synchro Materials
+  * Negates Special Summons
+  | misc                  = 
+  * Synchro Pendulum Monster
+  * Variable effects
+  * Requires control of specific card
+  * Limited activations
+  * Requires control of specific archetype
+  * Requires control of specific Monster type
+  * Only once per turn
   | database_id           = 
   }}

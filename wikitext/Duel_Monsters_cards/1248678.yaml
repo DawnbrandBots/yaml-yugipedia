@@ -21,6 +21,7 @@ wikitext: |-
   | atk                  = 3000
   | def                  = 0
   | password             = 
+  | materials            = 2 or more Level 8 monsters
   | effect_types         = Summoning condition, Ignition, Quick
   | text                 = 2+ [[Level]] 8 [[monsters]]<br />If a [[Token]] is on the [[field]], you can also [[Xyz Summon]] this card by using 1 [[Level]] 8 "[[Piña]]" monster you [[control]]. [[Once per turn]]: You can [[target]] up to 3 other "Piña" monsters you control; [[attach]] them to this card. Once per [[Chain]], when your opponent [[activate]]s a [[monster effect]] ([[Quick Effect]]): You can [[detach]] 1 [[material]] from this card; the activated effect becomes "[[Destroy]] 1 "[[Happiña Token]]" on the field".
   | fr_text              = 
@@ -33,7 +34,23 @@ wikitext: |-
   | sc_text              = 
   | jp_sets              = 
   PASO-JP040; Pride and Soul; Ultra Rare, Secret Rare, Prismatic Secret Rare
+  | mentions             = Happiña Token
+  | supports             = Monster Token
+  | anti-supports        = Monster Token
   | archseries           = Piña
   | supports_archetypes  = Piña
+  | action               = 
+  * Attaches from your field as Xyz Material
+  * Overwrites card effects
+  | m/s/t                = Destroys face-up Monster Cards
+  | summoning            = 
+  * 2+ Xyz Materials
+  * Does not require specific Xyz Materials
+  * Special Summons itself from your Extra Deck
+  | misc                 = 
+  * Requires control of specific Monster type
+  * Limited activations
+  * Requires control of specific archetype
+  * Once per Chain
   | database_id          = 
   }}

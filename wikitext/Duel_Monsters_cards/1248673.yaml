@@ -22,7 +22,7 @@ wikitext: |-
   | atk                   = 2400
   | def                   = 0
   | password              = 
-  | materials             = 
+  | materials             = 1 "Piña" monster + 1 or more Tokens
   | pendulum_effect_types = Condition, Continuous-like, Ignition-like
   | effect_types          = Trigger, Quick, Condition
   | pendulum_effect       = Gains these [[effect]]s based on the number of "[[Happiña Token]]s" on the [[field]].<br />● 2+: Your "[[Piña]]" [[Effect Monster]]s cannot be [[destroyed by battle]].<br />● 4+: [[Once per turn]]: You can [[Add a card|add]] 1 "Piña" card from your [[Main Deck|Deck]], [[GY]], or [[banish]]ment to your [[hand]].
@@ -45,7 +45,33 @@ wikitext: |-
   | sc_text               = 
   | jp_sets               = 
   PASO-JP031; Pride and Soul; Rare
+  | mentions              = Happiña Token
+  | supports              = Monster Token
   | archseries            = Piña
   | supports_archetypes   = Piña
+  | action                = 
+  * Adds from Deck to hand
+  * Adds from Graveyard to hand
+  * Adds from banishment to hand
+  * Activates upon Fusion Summon
+  * Returns from field to hand
+  * Tributes for cost
+  * Goes to Pendulum Zone
+  | m/s/t                 = 
+  * Negates the effects of your opponent's Effect Monsters
+  * Negates the effects of your opponent's Spell Cards
+  * Negates the effects of your opponent's Trap Cards
+  | summoning             = 
+  * 2+ Fusion Materials
+  * Requires archetype specific Fusion Materials
+  * Requires Tokens as Fusion Materials
+  | attack                = Prevents other cards being destroyed by battle
+  | misc                  = 
+  * Fusion Pendulum Monster
+  * Variable effects
+  * Requires control of specific card
+  * Limited activations
+  * Requires control of specific Monster type
+  * Only once per turn
   | database_id           = 
   }}

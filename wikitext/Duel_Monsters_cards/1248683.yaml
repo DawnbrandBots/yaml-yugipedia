@@ -19,7 +19,7 @@ wikitext: |-
   | property             = Quick-Play
   | password             = 
   | effect_types         = Effect, Ignition-like, Condition
-  | text                 = [[Target]] 1 [[monster]] on the [[field]]; [[Special Summon]] 1 "[[Happiña" Token]]" ([[Illusion]]/[[LIGHT]]/[[Level]] 1/[[ATK]] 0/[[DEF]] 0) to its controller's field in [[Defense Position]]. During your [[Main Phase]]: You can [[banish]] this card from your [[GY]]; [[Fusion Summon]] 1 [[Illusion]] [[Fusion Monster]] from your [[Extra Deck]], using monsters you [[control]], including a [[Token]], and/or Tokens your opponent controls. You can only use each effect of "Piña Circle" once per turn.
+  | text                 = [[Target]] 1 [[monster]] on the [[field]]; [[Special Summon]] 1 "[[Happiña Token]]" ([[Illusion]]/[[LIGHT]]/[[Level]] 1/[[ATK]] 0/[[DEF]] 0) to its controller's field in [[Defense Position]]. During your [[Main Phase]]: You can [[banish]] this card from your [[GY]]; [[Fusion Summon]] 1 [[Illusion]] [[Fusion Monster]] from your [[Extra Deck]], using monsters you [[control]], including a [[Token]], and/or Tokens your opponent controls. You can only use each effect of "Piña Circle" once per turn.
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -30,6 +30,25 @@ wikitext: |-
   | sc_text              = 
   | jp_sets              = 
   PASO-JP057; Pride and Soul; 
+  | mentions             = Happiña Token
+  | supports             = 
+  * Illusion
+  * Fusion Monster
+  * Monster Token
+  | anti-supports        = Monster Token
   | archseries           = Piña
+  | action               = 
+  * Activates from your Graveyard
+  * Sends from your field to your Graveyard
+  * Sends from your opponent's field to your opponent's Graveyard
+  * Uses cards on the player's field as Fusion Materials
+  * Uses cards on the opponent's field as Fusion Materials
+  * Must include particular Fusion Materials
+  | summoning            = 
+  * Special Summons Tokens
+  * Special Summons Tokens to your opponent's field
+  * Performs a Fusion Summon
+  | banished             = Banishes itself from Graveyard for cost
+  | misc                 = Only once per turn
   | database_id          = 
   }}
