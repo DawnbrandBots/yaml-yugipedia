@@ -1,7 +1,6 @@
 title: Goblindbergh
 wikitext: |-
   {{CardTable2
-  | tc_name         = 格布林德伯格
   | fr_name         = Gobelindbergh
   | de_name         = Goblindbergh
   | it_name         = Goblindbergh
@@ -11,6 +10,7 @@ wikitext: |-
   | romaji_name     = Goburindobāgu
   | ko_name         = 고블린드버그
   | ko_rr_name      = Gobeullindeubeogeu
+  | tc_name         = 格布林德伯格
   | sc_name         = 格布林德伯格
   | image           = Goblindbergh-SDPL-EN-C-1E.png
   | attribute       = EARTH
@@ -28,9 +28,9 @@ wikitext: |-
   | es_text         = Cuando esta carta es Invocada de Modo Normal: puedes Invocar de Modo Especial, desde tu mano, 1 monstruo de Nivel 4 o menor y además, después de eso, cambiar esta carta a Posición de Defensa.
   | ja_text         = ①：このカードが召喚した時に発動できる。手札からレベル４以下のモンスター１体を特殊召喚する。このカードが攻撃表示の場合、さらにこのカードは守備表示になる。
   | translated_text = When this card is Normal Summoned: You can Special Summon 1 Level 4 or lower monster from your hand, '''then, if this card is in Attack Position,''' change this card to Defense Position.
-  | tc_text         = 此卡召唤成功时，可从手牌特别召唤１只等级４以下的怪兽。若使用了前述效果，此卡将转为守备表示。
   | ko_text         = ①: 이 카드가 일반 소환에 성공했을 때에 발동할 수 있다. 패에서 레벨 4 이하의 몬스터 1장을 특수 소환한다. 이 효과를 발동했을 경우, 이 카드는 수비 표시가 된다.
-  | sc_text         = ①：此卡召唤时可以发动。从手牌将１只等级４以下的怪兽特殊召唤。此卡为攻击表示的情况下，此卡进而变为守备表示。
+  | tc_text         = 此卡召唤成功时，可从手牌特别召唤１只等级４以下的怪兽。若使用了前述效果，此卡将转为守备表示。
+  | sc_text         = ①：此卡召唤时可以发动。从手牌将1只等级4以下的怪兽特殊召唤。此卡为攻击表示的情况下，此卡进而变为守备表示。
   | en_sets         = 
   GENF-EN004; Generation Force; Common
   YS12-EN008; Starter Deck: Xyz Symphony; Common
@@ -87,11 +87,9 @@ wikitext: |-
   SR09-JP016; Structure Deck R: Warriors' Strike; Common
   23TP-JP403; Tournament Pack 2023 Vol.4; Common
   TH03-JP008; Half Deck: Warrior-Type x Xyz Summon; Common
-  | ae_sets               = 
+  | ae_sets         = 
   DUAD-AES03; Duelist Advance +1 Assist Pack; Ultra Rare
   TH03-AE008; Teaching Deck Warrior x Xyz Summon; Common
-  | tc_sets         = 
-  ST14-TC010; Duel Starter Deck; Common
   | kr_sets         = 
   GENF-KR004; Generation Force; Common
   DP12-KR006; Duelist Pack: Yuma; Rare
@@ -100,6 +98,8 @@ wikitext: |-
   SD29-KR020; Structure Deck: Master of Pendulum; Common
   SD33-KR016; Structure Deck: Powercode Link; Common
   SR09-KR016; Structure Deck R: Warriors' Strike; Common
+  | tc_sets         = 
+  ST14-TC010; Duel Starter Deck; Common
   | sc_sets         = 
   DBVS-SC047; Deck-Build Pack: Valiant Smashers; Common, Normal Parallel Rare
   TH03-SC008; Teaching Deck Warrior x Xyz Summon; Common

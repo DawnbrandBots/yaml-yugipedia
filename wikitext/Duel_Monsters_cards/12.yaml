@@ -1,16 +1,17 @@
 title: Exiled Force
 wikitext: |-
   {{CardTable2
-  | tc_name               = 無賴者傭兵部隊
   | fr_name               = La Troupe Exilée
   | de_name               = Truppen im Exil
   | it_name               = Forza Esiliata
-  | ko_name               = 반란 용병 부대
   | pt_name               = Força Exilada
   | es_name               = Fuerza Exiliada
   | ja_name               = ならず{{Ruby|者|もの}}{{Ruby|傭|よう}}{{Ruby|兵|へい}}{{Ruby|部|ぶ}}{{Ruby|隊|たい}}
   | romaji_name           = Narazumono Yōheibutai
   | translated_name       = Rogue Mercenary Force
+  | ko_name               = 반란 용병 부대
+  | tc_name               = 無賴者傭兵部隊
+  | sc_name               = 无赖者佣兵部队
   | image                 = ExiledForce-RA03-EN-PlScR-1E.png
   | attribute             = EARTH
   | types                 = Warrior / Effect
@@ -26,8 +27,9 @@ wikitext: |-
   | pt_text               = Você pode oferecer este card como Tributo e, depois, escolha 1 monstro no campo; destrua o alvo.
   | es_text               = Puedes Sacrificar esta carta, y después seleccionar 1 monstruo en el Campo; destruye ese objetivo.
   | ja_text               = ①：このカードをリリースし、フィールドのモンスター１体を対象として発動できる。そのモンスターを破壊する。
-  | tc_text               = 可以释放此卡进行发动。选择并破坏场上的１只怪兽。
   | ko_text               = 이 카드를 릴리스하고 발동한다. 필드 위에 존재하는 몬스터 1장을 선택하고 파괴한다.
+  | tc_text               = 可以释放此卡进行发动。选择并破坏场上的１只怪兽。
+  | sc_text               = ①：解放此卡，以场上的1只怪兽为对象可以发动。将该怪兽破坏。
   | en_sets               = 
   LOD-EN023; Legacy of Darkness; Super Rare
   DB2-EN143; Dark Beginning 2; Common
@@ -106,10 +108,6 @@ wikitext: |-
   | ae_sets               = 
   LOD-023; Legacy of Darkness; Super Rare
   TH03-AE010; Teaching Deck Warrior x Xyz Summon; Common
-  | tc_sets               = 
-  SP01-TC017; Starter Pack Volume 1; Rare
-  | sc_sets               = 
-  TH03-SC010; Teaching Deck Warrior x Xyz Summon; Common
   | kr_sets               = 
   LOD-KR023; Legacy of Darkness; Super Rare
   BP2-KR143; Beginner's Edition 2; Common
@@ -119,6 +117,10 @@ wikitext: |-
   SD17-KR011; Structure Deck: Warriors' Strike; Common
   GS02-KR007; Gold Series 2010; Common, Gold Rare
   XS12-KR016; X-Saber: Special Edition; Common
+  | tc_sets               = 
+  SP01-TC017; Starter Pack Volume 1; Rare
+  | sc_sets               = 
+  TH03-SC010; Teaching Deck Warrior x Xyz Summon; Common
   | ygo_sets              = 
   '''[[Pack 21 (YGOO-BP)|Pack 21]]'''
   | archseries            = Force
