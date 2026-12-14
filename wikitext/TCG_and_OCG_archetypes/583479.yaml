@@ -105,19 +105,125 @@ wikitext: |-
   |}
 
   ==Playing style==
-  "Witchcrafter" monsters are packed with two effects, with one of them being a [[Quick Effect]] that requires the player to [[discard]] a [[Spell Card]] to be activated. This effect of the lower-[[Level]] "Witchcrafter" monsters are all used to [[Special Summon]] another "Witchcrafter" monster from the [[Deck]], in which case it can only be activated during the [[Main Phase]], and as additional [[cost]], the monsters also need to be [[Tribute]]d. Meanwhile, this effect of the higher-Level monsters are various, ranged from Special Summoning another "Witchcrafter" from the [[hand]], to [[destroy]]ing a [[face-up]] card, to [[negating]] the effects of all face-up monsters the opponent controls.
 
-  "[[Witchcrafter Golem Aruru]]" has an effect to [[target]] a card the opponent controls or a "Witchcrafter" Spell in the player's [[GY]], and [[return]] the target to the hand, thus making it a rather unique member, because it can recover a Spell instead of discarding them. This effect can be triggered when a [[Spellcaster]] monster is targeted by an attack or card effect while "Aruru" is in the hand, making "Aruru" some sort of a [[hand trap]].
+  === General ===
+  The "Witchcrafter" playstyle is focused around Spellcaster monsters that have two effects, with one of them being a [[Quick Effect]] that requires the player to [[discard]] a [[Spell Card]] to be activated while managing their Spell Card resources in their hand. 
 
-  As for the other effect, the low-Level "Witchcrafter" monsters all have the same cost to use it, that is by [[banish]]ing themselves from the GY, which results in different effects. The high-Level ones, however, have more unique effects to use with different kind costs.
+  Most of the [[Level]] 4 or lower "Witchcrafter" monsters ("[[Witchcrafter Genni]]", "[[Witchcrafter Potterie]]", "[[Witchcrafter Pittore]]" and "[[Witchcrafter Schmietta]]") share the following [[Quick Effect]]: 
 
-  Despite a lot of discarding cost for their effects, a "Witchcrafter" Deck can still cover these losses, since their exclusive Spells can return themselves from the GY to the hand during the player's [[End Phase]], as long as the player controls a "Witchcrafter" monster.
+  "''During the [[Main Phase]] (Quick Effect): You can [[Tribute]] this card and discard 1 Spell; [[Special Summon]] 1 "Witchcrafter" monster from the [[Deck]], except "[own card name]".''" 
 
-  Depending on the situation, "Witchcrafter" players usually have two options in utilizing their Spells during a turn; either activating them to [[search]], Special Summon, or backup the "Witchcrafter" monsters, or to discard them as ammunition for the monsters instead (in which case the Spells will return to the hand when that turn is over). Even if the player runs out of Spells in their hand to activate "Witchcrafter" [[monster effect]]s, both of their [[Continuous Spell]]s - "[[Witchcrafter Scroll]]" and "[[Witchcrafter Bystreet]]" - can be sent them from the [[field]] to the GY as the cost replacement, instead of discarding them, and they can still be returned face-up to the field from the GY during the player's next End Phase.
+  Each of the aforementioned "Witchcrafter" monsters then share a unique effect activatable from the GY by [[banish]]ing themselves from said location:
 
-  Their Traps Cards, on the other hand, are used to salvage the used cards or even search for more cards; both also deal with banishment. "[[Witchcrafter Patronus]]" is useful to recycle the banished low-Level "Witchcrafter" monsters (due to their own effects in the GY), or the banished Spells due to the second effect of the other Trap, "[[Witchcrafter Masterpiece]]", to Special Summon a "Witchcrafter" monster from the Deck. 
+  {| class="wikitable"
+  ! Witchcrafter monster !! GY effect
+  |-
+  | Genni || Banish itself along with a "Witchcrafter" Spell to copy that card's effect
+  |-
+  | Potterie || Add a "Witchcrafter" card from the GY to the hand while having no cards in your hand
+  |-
+  | Pittore || Draw 1 card, then send 1 "Witchcrafter" card from the hand to the GY or banish your entire hand if you have none
+  |-
+  | Schmietta || Send 1 "Witchcrafter" card from the Deck to the GY, except "Schmietta"
+  |}
 
-  Overall, the strategy of "Witchcrafter" is that of grind and control which involve bringing out their higher-Level monsters that can disrupt the opponent's plays. Due to the constant recursion effect of their Spells and "[[Witchcrafter Patronus]]" combo with "[[Spell Chronicle]]", the Deck is capable of slowly out resourcing the opponent by constantly [[add]]ing Spell Cards to the hand to fuel their effects.
+  "[[Witchcrafter Edel]]" shares a similar Quick Efect to Special Summon another "Witchcrafter" monster like the previous four, except without Tributing itself; instead she can Tribute herself to Summon a Spellcaster monster from the GY.
+
+  Meanwhile, the effect of the higher-Level monsters are various, ranged from Special Summoning another "Witchcrafter" from the [[hand]], to [[destroy]]ing a [[face-up]] card ("[[Witchcrafter Haine|Haine]]"), to [[negating]] the effects of all face-up monsters the opponent controls ("[[Witchcrafter Madame Verre|Madame Verre]]").
+
+  "[[Witchcrafter Golem Aruru|Golem Aruru]]" has an effect to [[target]] a card the opponent controls or a "Witchcrafter" Spell in the player's [[GY]], and [[return]] the target to the hand, thus making it a rather unique member, because it can recover a Spell instead of discarding them. This effect can be triggered when a [[Spellcaster]] monster is targeted by an attack or card effect while "Aruru" is in the hand, making "Aruru" some sort of a [[hand trap]].
+
+  Despite a lot of discarding cost for their effects, a "Witchcrafter" Deck can still cover these losses, since their exclusive Spells can return themselves from the GY to the hand during the player's [[End Phase]], as long as the player controls a "Witchcrafter" monster. "[[Witchcrafter Terracottan]]" can recover a "Witchcrafter" card in the GY to Special Summon itself.
+
+  The Normal and Quick-Play Spell "Witchcrafter" cards each have a unique card activation effect and a shared secondary effect in the GY as well as a shared condition:
+
+  "''During your End Phase, if this card is in your GY and you control a "Witchcrafter" monster: You can add this card to your hand. You can only use 1 "[own card name]" effect per turn, and only once that turn.''"
+
+  {| class="wikitable"
+  ! Witchcrafter Spell !! Card activation effect
+  |-
+  | [[Witchcrafter Collaboration|Collaboration]] || Lets a "Witchcrafter" monster make a second attack during the Battle Phase, also while it attacks, the opponent cannot activate Spell/Trap Cards until the end of the Damage Step.
+  |-
+  | [[Witchcrafter Celebration|Celebration]] || Activates one of these effects, either: 
+  *Destroy one "Witchcrafter" monster you control and 1 card your opponent controls.
+  *Fusion Summon 1 "Witchcrafter" Fusion Monster by shuffling Spellcaster monstrers from your GY or banishment into the Deck.
+  |-
+  | [[Witchcrafter Confusion Confession|Confusion Confession]] || Fusion Summon 1 Fusion Monster using monsters from your hand or field as material, including a "Witchcrafter" monster.
+  |-
+  | [[Witchcrafter Creation|Creation]] || Add 1 "Witchcrafter" monster from your Deck to your hand.
+  |-
+  | [[Witchcrafter Draping|Draping]] || Return targeted Spells/Traps your opponent controls to the hand, up to the number of "Witchcrafter" monsters you control.
+  |-
+  | [[Witchcrafter Holiday|Holiday]] || Special Summons 1 "Witchcrafter" monster from your GY.
+  |-
+  | [[Witchcrafter Unveiling|Unveiling]] || Special Summons 1 "Witchcrafter" monster from your hand and prevents the opponent from activating cards/effects in response to the activation of your Spellcaster monster effects for the rest of this turn.
+  |}
+
+  Because of the shared GY effect and condition, "Witchcrafter" players must choose carefully with utilizing their Spells during a turn: either activating them for their primary (card activation) effects or to discard them as ammunition for the monsters' effects instead (in which case the Spells will add themselves to  the hand when that turn is over; alternatively, they can be used with "Witchcrafter Genni" to copy their effects). Even if the player runs out of Spells in their hand to activate "Witchcrafter" [[monster effect]]s, both of their [[Continuous Spell]]s - "[[Witchcrafter Scroll]]" and "[[Witchcrafter Bystreet]]" - can be sent them from the [[field]] to the GY as the cost replacement, instead of discarding them, and they can still be returned face-up to the field from the GY during the player's next End Phase. Their [[Field Spell Card]] "[[Witchcrafter Walpurgis]]" not only searches a "Witchcrafter" monster, but can substitute the discard costs of the "Witchcrafter" monster effects to send 1 "Witchcrafter" Spell/Trap from the Deck instead. "[[Witchcrafter Marka]]" can Tribute itself to add any of the "Witchcrafter" Continuous/Field Spells.
+
+  "[[Verre Magic - Lacrima of Light]]" is a Quick-Play Spell can either send a Spellcaster monster or a Spell from the Deck to the GY, or Special Summon a "Magistus" or "Witchcrafter" monster from the hand or Deck when the opponent activates a card or effect. Unlike other "Witchcrafter" Normal/Quick-Play Spells, "Verre Magic" does not recur itself from the GY into the hand.
+
+  Their Traps Cards, on the other hand, are used to salvage the used cards or even search for more cards; both also deal with banishment. "[[Witchcrafter Patronus]]" can recycle a Spellcaster monster in the GY or banishment and add a "Witchcrafter" Spell, then on a subsequent turn Special Summon a "Witchcrafter" monster  or the banished Spells due to the second effect of the other Trap, "[[Witchcrafter Masterpiece]]", to Special Summon a "Witchcrafter" monster from the Deck. Their [[Counter Trap Card]] "[[Witchcrafter Distortion]]" can easily negate the activation of a Spell/Trap Card or monster effect then on a subsequent turn, it can banish itself to add 1 Level 5 or higher Spellcaster monster from the Deck which is useful for setting up the effects of either "Golem Aruru" or "Marka" (which can Special Summon itself from the GY and Tribute an opponent's monster should the user's "Witchcrafter" monster leaves the field by an opponent's card effect).
+
+  "Witchcrafter" is also a [[Fusion Monster|Fusion]]-based deck; using the effects of "Terracottan", "[[Witchcrafter Confusion Confession|Confusion Confession]]" or "[[Witchcrafter Celebration|Celebration]]" ("Terracottan" and "Confusion Confession" uses monsters in the hand or field as Fusion Materials while "Celebration" shuffles the Fusion Materials from the GY or banishment into the Deck), the archetype can [[Fusion Summon]] any of their three boss monsters: "[[Witchcrafter Vice-Madame|Vice-Madame]]", "[[Witchcrafter Pupils|Pupils]]" and "[[Wtichcrafter Madame Rilliona|Madame Rilliona]]" (the former two each require 1 "Witchcrafter" monster and 1 Spellcaster monster while "Madame Rilliona" requires "Witchcrafter Madame Verre" and 2 Spellcaster monsters): 
+
+  *"Vice-Madame" can activate one of 3 Quick Effects whenever a non-Fusion Spellcaster monster activates its effect or a Spell Card/effect is activated to either destroy 1 card on the field, Special Summon a Level 7 or lower "Witchcrafter" monster or add 1 "Witchcrafter" Spell/Trap from the GY. This makes her a versatile boss monster with a mix of both disruption and recoverability. 
+
+  *"Pupils" has the Quick Effect useable during the Main or Battle Phase to either add a "Witchcrafter Spell" from the Deck to the hand or copy the card activation's effect of a Normal or Quick-Play "Witchcrafter" Spell revealed in the hand, making it useful for copying or double up on disruptive effects such as "Creation" or "Celebration" (which in addition to its Fusion Summon effect, it can also destroy one of the user's "Witchcrafter" monsters and 1 card the opponent controls) when used during the opponent's turn. During the user's End Phase, it can return one banished "Witchcrafter" card to the GY, making it useful for retrieving "Witchcrafter" Spells that were banished by "Genni" or Traps that banished themselves for their secondary effects, to then be added back by either their own effects or by the effect of "Vice-Madame".
+
+  *"Madame Rilliona" Special Summons up to 3 Level 7 or lower "Witchcrafter" monsters with different Attributes from the hand/Deck upon her Fusion Summon. "Madame Rilliona" can also revive herself from the GY during the End Phase by revealing a Spell in the hand.
+
+  Overall, the strategy of "Witchcrafter" is that of grind and control which involve bringing out their higher-Level monsters that can disrupt the opponent's plays. Due to the constant recursion effect of their Spells when used, the Deck is capable of slowly out resourcing the opponent by constantly [[add]]ing Spell Cards to the hand to fuel their effects.
+
+  ===Other additions===
+  "Witchcrafter" can synergize with various other Spellcaster-focused archetypal strategies, provided that they do not use the on-hand Special Summon effect of "Terracottan" or the on-field effect of "Madame Rilliona"; both of their effects restrict the player from Special Summoning non-"Witchcrafter" monsters or non-Fusion Monsters from the Extra Deck for the rest of the turn, respectively.
+
+  Thematically, "Witchcrafter" cards pair very well with "[[Endymion]]" (more specifically, the subset of "Endymion" support focused on "[[Regulus, the Prince of Endymion]]") cards due to the inclusion of "[[Genni, the Maid of Endymion]]" and "[[Verre, the Maid of Endymion]]" being members of both archetypes. "Regulus" is a free Spellcaster body that can be Special Summoned from the hand by revealing a Spellcaster monster (with the drawback of losing some LP). Upon Summon, "Regulus" can add any Spell that mentions himself, the most important being "[[Empire of Endymion]]" which in turn can add "Regulus" or a card that mentions him; this will mainly be "Verre, the Maid of Endymion" which in turn can freely Special Summon herself during the turn the user activates a Spell Card or effect. Upon Special Summon, "Verre, the Maid of Endymion" can add a "Witchcrafter" Spell/Trap from the Deck, thus being able to kickstart the "Witchcrafter" combos. "Genni, the Maid of Endymion" can freely Special Summon herself if the user controls a Spellcaster monster, then has the Quick Effect to banish a Spellcaster and Special Summon a "Witchcrafter" monster from the Deck.
+
+  "Witchcrafter" also benefits with a small subset of "Magistus" and "[[Invoked]]" cards. Any of the Level 4 or lower "Witchcrafter" (and the aforementioned "Endymion") monsters can be used to [[Link Summon]] "[[Artemis, the Magistus Moon Maiden]]" and "[[Endymion, the Crescent Magistus]]" which can equip the former to the latter, allowing the former to add "[[Crowley, the Gifted Magistus]]" from the Deck to the hand. This then allows the addded "Crowley" to Special Summon itself, then its on Summon effect can Fusion Summon any desired "Magistus" or "Invoked" Fusion Monster.
+
+  As the Deck runs a few Level 6 or higher DARK Spellcaster monsters ("Marka" or "Haine"), "Witchcrafter" decks can easily access "[[Dark Magician of Destruction]]" for either "[[Dark Magical Curtain]]" and/or "[[The Gaze of Timaeus]]". 
+
+  {{Combo steps
+  | width   = 800px
+  | opening = "[[Witchcrafter Marka]]" + 1 card in hand to be discarded
+  | end     = Monster Zones: "[[Witchcrafter Pupils]]" + "[[Witchcrafter Marka]]" + "[[Genni, the Maid of Endymion]]" + "[[Witchcrafter Madame Rilliona]]" + "[[Witchcrafter Vice-Madame]]" + "[[Zoroa, the Magistus Verethragna]]"
+  Spell & Trap Zones and Field Zone: "[[Witchcrafter Walpurgis]]" + "[[Artemis, the Magistus Moon Maiden]]" (equipped to "Verethragna") + "[[Witchcrafter Celebration]]" (Set)
+  Hand: "[[Witchcrafter Draping]]"
+  | steps   = 
+  # Activate the effect of "[[Witchcrafter Marka]]" ("Marka") by Tributing itself from the hand/field to add "[[Witchcrafter Walpurgis]]" ("Walpurgis") from your Deck to your hand.
+  # Activate "Walpurgis", then activate its on-field effect to add "[[Witchcrafter Genni]]" ("Genni") and discard 1 card (other than "Genni").
+  # Normal Summon "Genni", then activate the Quick Effect of "Genni" by Tributing herself and sending "[[Witchcrafter Creation]]" ("Creation") from your Deck to the GY to Special Summon "[[Witchcrafter Schmietta]]" ("Schmietta").
+  # Activate the Quick effect of "Schmietta" by Tributing herself and sending "[[Witchcrafter Draping]]" ("Draping") from your Deck to the GY to Special Summon "[[Verre, the Maid of Endymion]]" ("Maid Verre").
+  # Upon Special Summon, activate the effect of "Maid Verre" to add "[[Witchcrafter Celebration]]" ("Celebration") from your Deck to your hand.
+  # Activate the effect of "Genni" in the GY by banishing herself and "Creation" from the GY to apply the effect of "Creation" to add "[[Witchcrafter Terracottan]]" from your Deck to your hand.
+  # Activate "Celebration" to Fusion Summon "[[Witchcrafter Vice-Madame]]" ("Vice-Madame") by shuffling "Marka" from your GY and "Genni" from your banishment into the Deck.
+  # Activate the effect of "Schmietta" by banishing herself from the GY to send a "Witchcrafter" card from your Deck to the GY (as Chain Link 1), then activate the Quick Effect of "Vice-Madame" of Special Summoning a Level 7 or lower "Witchcrafter" monster from the Deck in response (as Chain Link 2). The Chain resolves by Special Summoning "Genni" from the Deck, and "Schmietta" sending "[[Witchcrafter Madame Verre]]" ("Madame Verre") from your Deck to the GY.
+  # Use "Genni" to [[Link Summon]] "[[Artemis, the Magistus Moon Maiden]]" ("Artemis")
+  # Use "Artemis" and "Maid Verre" to Link Summon "[[Endymion, the Crescent of Magistus]] ("Endymion Crescent")
+  # Activate the effect of "Endymion Crescent" by targetting itself to equip itself with "Artemis" from your GY.
+  # Activate the effect of "Artemis" that is equipped to "Endymion Crescent" to add "[[Crowley, the Gifted Magistus]]" ("Crowley") from your Deck to your hand
+  # Activate the effect of "Crowley" that was just added to the hand to Special Summon itself from there.
+  # Activate the effect of that Special Summoned "Crowley" to Fusion Summon "[[Zoroa, the Magistus Verethragna]]" ("Verethragna") using "Crowley" and "Endymion Crescent".
+  # Activate the effect of "Verethragna" to target "Artemis" to equip the latter to the former.
+  # Activate the effect of "Terracottan" in the hand by targetting "Genni" in the GY to add "Genni" to the hand and Special Summon "Terracottan".
+  # Activate the effect of "Terracottan" to Fusion Summon (as Chain Link 1), then activate the Quick Effect of "Vice-Madame" in response to add 1 "Witchcrafter" Spell/Trap from the GY (as Chain Link 2). The Chain resolves by adding "Celebration" from the GY to the hand and Fusion Summoning "[[Witchcrafter Pupils]]" using "Terracottan" on the field and "Genni" in the hand
+  # Activate the Quick Effect of "Pupils" by revealing "Celebration" in the hand to copy its Fusion Summon effect, Fusion Summoning "[[Witchcrafter Madame Rilliona]]" ("Madame Rilliona") by shuffling "Madame Verre", "Crowley" "Endymion Crescent" from your GY (or "Schmietta" from your banishment) into the Deck.
+  # Activate the effect of "Madame Rilliona" to Special Summon "Marka" and "[[Genni, the Maid of Endymion]]" ("Maid Genni").
+  # Set "Celebration", then proceed to the End Phase.
+  # Activate the effect of "Pupils" to return the banished copy of "Creation" into the GY.
+  # Activate the GY effect of "Draping" to add itself from your GY to your hand.
+  # Activate the GY effect of "Creation" to add itself from your GY to your hand.
+  # During the opponent's turn, the user has the following disruptions:
+
+  * "Verethragna" which has a Quick Effect to negate an activated monster effect and destroy a card on the opponent's field.
+  * "Celebration" can destroy both a "Witchcrafter" monster you control and an opponent's card on the field (ideally "Marka").
+  * If "Marka" is in the GY, then should a "Witchcrafter" monster you control leaves the field by an opponent's card effect, it can Special Summon itself and Tribute an opponent's monster.
+  * "Vice-Madame" can destroy a card on the field with her Quick Effect, add a "Witchcrafter" Spell/Trap, and can potentially Summon another "Witchcrafter" monster from the Deck to replace "Marka" after using "Celebration" (most notably "[[Witchcrafter Haine]]" to destroy a face-up card on the opponent's field while also protecting other Spellcasters from being targetted by the opponent with card effects).
+  * "Maid Genni" which has a Quick Effect to banish any Spellcaster the user controls to Special Summon a "Witchcrafter" monster from the Deck (such as "Madame Verre" which has the Quick Effect to negate the effects of all face-up monsters the user controls).
+  * "Pupils" can copy the effect of "Draping" to return Spells/Traps the opponent controls.
+  }}
+
   ===Recommended cards===
   {{Decklist|Recommended cards
   <!--This is not an exact Decklist. Please do not add multiples or staples.-->
@@ -194,7 +300,7 @@ wikitext: |-
   ** [[Mysterion the Dragon Crown]]
   ** [[Nightmare-Eyes Restrict]]
   ** [[Secreterion Dragon]]
-  * Targets for "Dunamis Magistus"
+  * Targets for "Dunamis Magistus" or "Crowley, the Gifted Magistus"
   ** [[Aiwass, the Magistus Spell Spirit]]
   ** [[Invoked Magistus Heruvim]]
   *** [[Invoked Mechaba]]
@@ -213,6 +319,7 @@ wikitext: |-
 
   |link monsters =
   * [[Akashic Magician]]
+  * [[Artemis, the Magistus Moon Maiden]]
   * [[Crowley, the First Propheseer]]
   * [[Day-Breaker the Shining Magical Warrior]]
   * [[Endymion, the Crescent of Magistus]]
