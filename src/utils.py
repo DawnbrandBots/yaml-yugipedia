@@ -2,6 +2,7 @@
 # SPDX-Licence-Identifier: LGPL-3.0-or-later
 import random
 from logging import getLogger
+from os import PathLike
 from platform import python_version
 from time import sleep
 
@@ -25,19 +26,47 @@ def get_retry(client: httpx2.Client, url: str) -> httpx2.Response:
             sleep(random.uniform(1 + retry, 2 + retry))
 
 
-def download(
-    client: httpx2.Client, yaml: YAML, continue_key: str, url: str, skip_condition=None
-) -> str | None:
+def query(client: httpx2.Client, url: str) -> dict:
     logger.info(url)
     response = client.get(url, follow_redirects=True)
     response.raise_for_status()
     result = response.json()
     logger.debug(f"{url} | {result}")
-    if not result.get("batchcomplete"):
-        logger.warning(f"batchcomplete != true | {url}")
     warnings = result.get("warnings")
     if warnings:
         logger.warning(f"{warnings} | {url}")
+    return result
+
+
+def write_page(yaml: YAML, page: dict, path: str | PathLike) -> None:
+    pageid = page["pageid"]
+    n_revisions = len(page["revisions"])
+    contentformat = page["revisions"][0]["contentformat"]
+    contentmodel = page["revisions"][0]["contentmodel"]
+    if n_revisions != 1:
+        logger.warning(f"{n_revisions} revisions | {pageid}")
+    if contentformat != "text/x-wiki":
+        logger.warning(f"contentformat = {contentformat} | {pageid}")
+    if contentmodel != "wikitext":
+        logger.warning(f"contentmodel = {contentmodel} | {pageid}")
+    with open(path, mode="w", encoding="utf-8") as out:
+        title = page["title"]
+        logger.info(f"Writing out {path} [{title}]")
+        yaml.dump(
+            {
+                "title": title,
+                "wikitext": LiteralScalarString(page["revisions"][0]["content"]),
+            },
+            out,
+        )
+
+
+def download(
+    client: httpx2.Client, yaml: YAML, continue_key: str, url: str
+) -> str | None:
+    result = query(client, url)
+    if not result.get("batchcomplete"):
+        logger.warning(f"batchcomplete != true | {url}")
     continue_value = (
         result["continue"][continue_key] if result.get("continue") else None
     )
@@ -45,27 +74,5 @@ def download(
         logger.warning(f"No results! | {url}")
         return
     for page in result["query"]["pages"]:
-        pageid = page["pageid"]
-        if skip_condition is not None and skip_condition(page):
-            logger.debug(f"Skipping {pageid} | {url}")
-            continue
-        n_revisions = len(page["revisions"])
-        contentformat = page["revisions"][0]["contentformat"]
-        contentmodel = page["revisions"][0]["contentmodel"]
-        if n_revisions != 1:
-            logger.warning(f"{n_revisions} revisions | {pageid} | {url}")
-        if contentformat != "text/x-wiki":
-            logger.warning(f"contentformat = {contentformat} | {pageid} | {url}")
-        if contentmodel != "wikitext":
-            logger.warning(f"contentmodel = {contentmodel} | {pageid} | {url}")
-        with open(f"{pageid}.yaml", mode="w", encoding="utf-8") as out:
-            title = page["title"]
-            logger.info(f"Writing out {pageid}.yaml [{title}] | {url}")
-            yaml.dump(
-                {
-                    "title": title,
-                    "wikitext": LiteralScalarString(page["revisions"][0]["content"]),
-                },
-                out,
-            )
+        write_page(yaml, page, f"{page['pageid']}.yaml")
     return continue_value
