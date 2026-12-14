@@ -1,11 +1,11 @@
-# SPDX-FileCopyrightText: © 2022–2024 Kevin Lu
+# SPDX-FileCopyrightText: © 2022–2026 Kevin Lu
 # SPDX-Licence-Identifier: LGPL-3.0-or-later
 import random
 from logging import getLogger
 from platform import python_version
 from time import sleep
 
-import httpx
+import httpx2
 from ruamel.yaml import YAML
 from ruamel.yaml.scalarstring import LiteralScalarString
 
@@ -13,20 +13,20 @@ logger = getLogger(__name__)
 
 
 # User agents containing the substring "python" in any casing are forbidden after 2023-01-28
-user_agent = f"https://github.com/DawnbrandBots/yaml-yugipedia httpx/{httpx.__version__} py/{python_version()}"
+user_agent = f"https://github.com/DawnbrandBots/yaml-yugipedia httpx2/{httpx2.__version__} py/{python_version()}"
 
 
-def get_retry(client: httpx.Client, url: str) -> httpx.Response:
+def get_retry(client: httpx2.Client, url: str) -> httpx2.Response:
     for retry in range(5):
         try:
             return client.get(url, follow_redirects=True)
-        except httpx.RequestError as e:
+        except httpx2.RequestError as e:
             logger.warning(f"TRY {retry}\t{e}\t{url}")
             sleep(random.uniform(1 + retry, 2 + retry))
 
 
 def download(
-    client: httpx.Client, yaml: YAML, continue_key: str, url: str, skip_condition=None
+    client: httpx2.Client, yaml: YAML, continue_key: str, url: str, skip_condition=None
 ) -> str | None:
     logger.info(url)
     response = client.get(url, follow_redirects=True)

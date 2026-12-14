@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: © 2022–2024 Kevin Lu
+# SPDX-FileCopyrightText: © 2022–2026 Kevin Lu
 # SPDX-Licence-Identifier: LGPL-3.0-or-later
 import logging
 import random
@@ -6,7 +6,7 @@ import sys
 from time import sleep
 from urllib.parse import quote
 
-import httpx
+import httpx2
 from ruamel.yaml import YAML
 
 from utils import download, user_agent
@@ -19,7 +19,7 @@ def main():
         )
     logging.basicConfig(level=logging.INFO)
     category = sys.argv[1]
-    with httpx.Client(http2=True, headers={"User-Agent": user_agent}) as client:
+    with httpx2.Client(http2=True, headers={"User-Agent": user_agent}) as client:
         yaml = YAML()
         url = "https://yugipedia.com/api.php?action=query&redirects=true&generator=categorymembers&prop=revisions&rvprop=content&format=json&formatversion=2&gcmlimit=50"
         url += f"&gcmtitle=Category:{category}"
@@ -30,7 +30,7 @@ def main():
         while gcmcontinue is not None:
             logging.info(f"gcmcontinue = {gcmcontinue}")
             sleep(random.uniform(1, 2))
-            # URL encode first to prevent httpx from doing so and double-encoding earlier parts of the URL
+            # URL encode first to prevent httpx2 from doing so and double-encoding earlier parts of the URL
             gcmurl = f"{url}&gcmcontinue={quote(gcmcontinue)}"
             gcmcontinue = download(client, yaml, "gcmcontinue", gcmurl)
 
