@@ -3,19 +3,27 @@ wikitext: |-
   {{Unofficial name|English}}
   {{Unofficial lore|English}}
   {{CardTable2
-  | ja_name         = {{Ruby|善|ぜん}}{{Ruby|良|りょう}}なる{{Ruby|仔|こ}}{{Ruby|羊|ひつじ}} フェルト
-  | romaji_name     = Zenryōnaru Kohitsuji Feruto
-  | image           = FelttheVirtuousLamb-RDSJMP-JP-OP.png
-  | attribute       = LIGHT
-  | types           = Beast / Effect
-  | level           = 4
-  | atk             = 0
-  | def             = 500
-  | requirement     = TBA
-  | text            = TBA
-  | ja_requirement  = 
-  | ja_text         = 
-  | jp_sets         = 
+  | ja_name        = {{Ruby|善|ぜん}}{{Ruby|良|りょう}}なる{{Ruby|仔|こ}}{{Ruby|羊|ひつじ}} フェルト
+  | romaji_name    = Zenryōnaru Kohitsuji Feruto
+  | image          = FelttheVirtuousLamb-RDSJMP-JP-OP.png
+  | attribute      = LIGHT
+  | types          = Beast / Effect
+  | level          = 4
+  | atk            = 0
+  | def            = 500
+  | requirement    = During the [[turn]] you [[Normal Summon]]ed this card, [[send]] the top card of your [[Main Deck|Deck]] to the [[Graveyard]].
+  | text           = Until the end of your opponent's next turn, neither [[player]] takes [[battle damage]] from [[battle]]s involving this card. Then, if your opponent [[activate]]d a [[Trap Card]] this turn, you can [[Set]] 1 non-[[Legend]] Trap Card from either Graveyard to your [[Spell & Trap Zone]]. If you do, you can only [[declare]] an [[attack]] once this turn.
+  | ja_requirement = 
+  | ja_text        = 
+  | jp_sets        = 
   RD/SJMP-JP071; Saikyō Jump February 2027 promotional card; Normal Parallel Rare
-  | database_id     = 
+  | action         = 
+  * Activates during the turn in which it was Normal Summoned
+  * Sends from the top of your Deck to your Graveyard for cost
+  * Sets from your Graveyard
+  * Sets from your opponent's Graveyard to your field
+  | attack         = Prevents your monsters from attacking
+  | life_points    = Prevents battle damage
+  | misc           = Turn limited effects
+  | database_id    = 
   }}
