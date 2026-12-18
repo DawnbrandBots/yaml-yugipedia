@@ -16,10 +16,13 @@ wikitext: |-
   | ko_name              = 
   | ko_rr_name           = 
   | sc_name              = 
-  | image                = CubicVajra-MVB1-JP-OP.png
+  | image                = 
+  1; CubicVajra-MVB1-JP-UR.png
+  2; CubicVajra-MVB1-JP-UR-EA.png
+  | current_image        = 1
   | card_type            = Spell
   | property             = Normal
-  | password             = 
+  | password             = 35848331
   | effect_types         = Effect, Ignition-like, Condition
   | text                 = [[Add a card|Add]] 1 card from your [[Main Deck|Deck]] to your [[hand]] that has an [[effect]] that places [[Cubic Counter]](s), then if you added a monster, inflict 800 [[Effect damage|damage]] to your opponent. You can [[banish]] this card from your [[GY]]; [[Special Summon]] 1 "[[Vijam the Cubic Seed]]" from your GY, then you can [[Fusion Summon]] 1 "[[Cubic]]" [[Fusion Monster]] from your [[Extra Deck]], using [[monsters]] from your hand or [[field]]. You can only use each effect of "Cubic Vajra" once per turn.
   | fr_text              = 
@@ -27,7 +30,7 @@ wikitext: |-
   | it_text              = 
   | pt_text              = 
   | es_text              = 
-  | ja_text              = 
+  | ja_text              = このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：方界カウンターを置く効果を持つカード１枚をデッキから手札に加える。この効果でモンスターを手札に加えた場合、さらに相手に８００ダメージを与える。②：墓地のこのカードを除外して発動できる。自分の墓地から「方界胤ヴィジャム」１体を特殊召喚する。その後、自分の手札・フィールドのモンスターを融合素材とし、「方界」融合モンスター１体を融合召喚できる。
   | ko_text              = 
   | sc_text              = 
   | jp_sets              = 
@@ -49,5 +52,5 @@ wikitext: |-
   * Performs a Fusion Summon
   | life_points          = Damages your opponent
   | misc                 = Only once per turn
-  | database_id          = 
+  | database_id          = 24061
   }}

@@ -14,13 +14,16 @@ wikitext: |-
   | ko_name              = 
   | ko_rr_name           = 
   | sc_name              = 
-  | image                = IllusionPalladiumOracleMahad-MVB1-JP-OP.png
+  | image                = 
+  1; IllusionPalladiumOracleMahad-MVB1-JP-UR.png
+  2; IllusionPalladiumOracleMahad-MVB1-JP-UR-EA.png
+  | current_image        = 1
   | attribute            = LIGHT
   | types                = Spellcaster / Effect
   | level                = 7
   | atk                  = 2500
   | def                  = 2100
-  | password             = 
+  | password             = 09843627
   | effect_types         = Unclassified, Condition, Continuous, Trigger
   | text                 = If you have a [[banish]]ed [[LIGHT]] or [[DARK]] [[monster]], you can [[Special Summon]] this card (from your [[hand]]). You can only Special Summon "Illusion Palladium Oracle Mahad" once per turn this way. This card's [[original ATK]] is doubled while a DARK monster is on the [[field]]. If this card [[destroy]]s a monster by [[battle]] and you have "[[Dark Magician]]" in your field or [[GY]]: Inflict [[damage]] to your opponent equal to the destroyed monster's original ATK.
   | fr_text              = 
@@ -28,7 +31,7 @@ wikitext: |-
   | it_text              = 
   | pt_text              = 
   | es_text              = 
-  | ja_text              = 
+  | ja_text              = このカード名の①の方法による特殊召喚は１ターンに１度しかできない。①：自分の光・闇属性モンスターのいずれかが除外されている場合、このカードは手札から特殊召喚できる。②：フィールドに闇属性モンスターが存在する限り、このカードの元々の攻撃力は倍になる。③：このカードが戦闘でモンスターを破壊した場合、自分のフィールドか墓地に「ブラック・マジシャン」が存在していれば発動する。破壊したそのモンスターの元々の攻撃力分のダメージを相手に与える。
   | ko_text              = 
   | sc_text              = 
   | jp_sets              = 
@@ -51,5 +54,5 @@ wikitext: |-
   | misc                 = 
   * Requires control of specific Attribute
   * Requires control of specific card
-  | database_id          = 
+  | database_id          = 24060
   }}

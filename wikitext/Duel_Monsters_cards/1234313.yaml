@@ -12,18 +12,18 @@ wikitext: |-
   | ko_name              = 
   | ko_rr_name           = 
   | sc_name              = 
-  | image                = TimeChain-MVB1-JP-OP.png
+  | image                = TimeChain-MVB1-JP-UR.png
   | card_type            = Trap
   | property             = Continuous
-  | password             = 
+  | password             = 61237030
   | effect_types         = Condition, Effect, Continuous-like, Trigger-like
-  | text                 = [[Destroy]] this card during your opponent's 2nd [[Standby Phase]] after [[activation]]. [[Activate]] this card when your [[monster]] is targeted for an [[attack]]: Neither battling monster can be [[destroyed by that battle]], also [[banish]] them after [[damage calculation]] until their controller's 2nd Standby Phase. [[Negate]] the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your [[Draw Phase]], before you draw: You can give up your [[normal draw]] this turn, and if you do, [[Add a card|add]] 1 monster from your Deck to your hand.
+  | text                 = [[Destroy]] this card during your opponent's 2nd [[Standby Phase]] after [[activation]]. [[Activate]] this card when your [[monster]] is targeted for an [[attack]]: Neither battling monster can be [[destroyed by that battle]], also [[banish]] them after [[damage calculation]] until their controller's 2nd Standby Phase. [[Negate]] the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your [[Draw Phase]], instead of conducting your [[normal draw]]: You can [[Add a card|add]] 1 monster from your Deck to your hand.
   | fr_text              = 
   | de_text              = 
   | it_text              = 
   | pt_text              = 
   | es_text              = 
-  | ja_text              = 
+  | ja_text              = このカードは発動後、２回目の相手スタンバイフェイズに破壊される。①：自分のモンスターが攻撃対象に選択された時にこのカードを発動できる。お互いのモンスターはその戦闘では破壊されず、ダメージ計算後にそれぞれ自身の２回目のスタンバイフェイズまで除外される。②：このカードの①の効果で除外されているモンスター及びそのモンスターと元々のカード名が同じモンスターが発動した効果は無効化される。③：自分ドローフェイズに通常のドローを行う代わりに発動できる。デッキからモンスター１体を手札に加える。
   | ko_text              = 
   | sc_text              = 
   | jp_sets              = 
@@ -39,5 +39,5 @@ wikitext: |-
   | attack               = Prevents other cards being destroyed by battle
   | banished             = Banishes battling monster after damage calculation
   | misc                 = Before normal draw
-  | database_id          = 
+  | database_id          = 24062
   }}

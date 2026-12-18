@@ -14,13 +14,16 @@ wikitext: |-
   | ko_name              = 
   | ko_rr_name           = 
   | sc_name              = 
-  | image                = GandoraXtheBlackmetalRampagingDragon-MVB1-JP-OP.png
+  | image                = 
+  1; GandoraXtheBlackmetalRampagingDragon-MVB1-JP-UR.png
+  2; GandoraXtheBlackmetalRampagingDragon-MVB1-JP-UR-EA.png
+  | current_image        = 1
   | attribute            = DARK
   | types                = Dragon / Effect
   | level                = 8
   | atk                  = 0
   | def                  = 0
-  | password             = 
+  | password             = 62459628
   | effect_types         = Trigger, Trigger, Trigger, Condition
   | text                 = If this card is [[Add a card|added]] from the [[Main Deck|Deck]] to your [[hand]], except by drawing it: You can [[Special Summon]] it. If this card is Special Summoned: You can [[pay]] half your [[LP]]; [[destroy]] as many other monsters on the [[field]] as possible, and if you do, inflict [[Effect damage|damage]] to your opponent equal to the highest [[ATK]] on the field among the destroyed [[face-up]] monsters they own, and if you do that, this card gains that much [[ATK]]. If this card is [[destroy]]ed: You can [[Add a card|add]] 1 "[[Final Geas]]" from your Deck to your hand. You can only use each effect of "Gandora-X the Blackmetal Rampaging Dragon" [[once per turn]].
   | fr_text              = 
@@ -28,7 +31,7 @@ wikitext: |-
   | it_text              = 
   | pt_text              = 
   | es_text              = 
-  | ja_text              = 
+  | ja_text              = このカード名の①②③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードがドロー以外の方法でデッキから手札に加わった場合に発動できる。このカードを特殊召喚する。②：このカードが特殊召喚した場合、ＬＰを半分払って発動できる。フィールドの他のモンスターを全て破壊し、破壊した元々の持ち主が相手である表側表示モンスターの一番高い攻撃力分のダメージを相手に与え、その攻撃力分だけこのカードの攻撃力はアップする。③：このカードが破壊された場合に発動できる。デッキから「ファイナル・ギアス」１枚を手札に加える。
   | ko_text              = 
   | sc_text              = 
   | jp_sets              = 
@@ -49,5 +52,5 @@ wikitext: |-
   * Halves the player's LP
   * Damages your opponent
   | misc                 = Only once per turn
-  | database_id          = 
+  | database_id          = 24059
   }}
