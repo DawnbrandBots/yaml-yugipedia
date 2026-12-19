@@ -15,14 +15,13 @@ wikitext: |-
   | ko_rr_name          = 
   | sc_name             = 
   | sc_pinyin_name      = 
-  | image               = RoguetheDaggerofEndymion-27PP-JP-OP.png
+  | image               = RoguetheDaggerofEndymion-27PP-JP-C.png
   | attribute           = FIRE
   | types               = Spellcaster / Effect
   | level               = 3
   | atk                 = 1500
   | def                 = 200
-  | password            = 
-  | materials           = 
+  | password            = 83977964
   | effect_types        = Trigger, Quick, Condition
   | text                = If this card is [[Normal Summon|Normal]] or [[Special Summon]]ed: You can [[add]] 1 card that [[mention]]s "[[Spell Counter]]" in its effect text or 1 "[[Endymion]]" card from your [[Main Deck|Deck]] to your [[hand]], except "Rogue, the Dagger of Endymion". During the [[Main Phase]], if you have "[[Regulus, the Prince of Endymion]]" in your [[field]] or [[GY]] ([[Quick Effect]]): You can [[target]] 1 card your opponent controls; give [[control]] of this card to your opponent, and if you do, [[destroy]] that card. You can only use 1 "Rogue, the Dagger of Endymion" [[effect]] per turn, and only once that turn.
   | fr_text             = 
@@ -30,7 +29,7 @@ wikitext: |-
   | it_text             = 
   | pt_text             = 
   | es_text             = 
-  | ja_text             = 
+  | ja_text             = このカード名の①②の効果は１ターンに１度、いずれか１つしか使用できない。①：このカードが召喚・特殊召喚した場合に発動できる。「エンディミオンの懐剣ローグ」を除く、「エンディミオン」カードまたは効果テキストに「魔力カウンター」と記されたカード１枚をデッキから手札に加える。②：自分・相手のメインフェイズに、自分のフィールドか墓地に「聖月の皇太子レグルス」が存在する場合、相手フィールドのカード１枚を対象として発動できる。このカードのコントロールを相手に移し、対象のカードを破壊する。
   | ko_text             = 
   | sc_text             = 
   | jp_sets             = 
@@ -54,5 +53,5 @@ wikitext: |-
   * Mentions
   * Requires control of specific card
   * Only once per turn
-  | database_id         = 
+  | database_id         = 24313
   }}
