@@ -19,7 +19,7 @@ wikitext: |-
   | property              = Normal
   | password              = 
   | effect_types          = Effect, Quick-like, Condition
-  | text                  = If you control a Level 8 Fiend monster: Destroy all face-up cards your opponent controls. You can banish this card from your GY, then target 1 Level 8 Fiend monster in your GY; Special Summon it, then you can discard 1 card, and if you do, destroy 1 card your opponent controls. You can only use 1 "Spiral Wave" effect per turn, and only once that turn.
+  | text                  = If you [[control]] a [[Level]] 8 [[Fiend]] [[monster]]: [[Destroy]] all [[face-up]] cards your opponent [[control]]s. You can [[banish]] this card from your [[GY]], then [[target]] 1 Level 8 Fiend monster in your GY; [[Special Summon]] it, then you can [[discard]] 1 card, and if you do, destroy 1 card your opponent controls. You can only use 1 "Spiral Wave" [[effect]] per turn, and [[once per turn|only once that turn]].
   | fr_text               = 
   | de_text               = 
   | it_text               = 
@@ -30,6 +30,23 @@ wikitext: |-
   | sc_text               = 
   | jp_sets               = 
   RC05-JP007; Rarity Collection: Climax Scene Edition; Ultra Rare, Secret Rare
-  | database_id           = 
+  | supports              = Fiend
   | archseries            = Signature move
+  | action                = 
+  * Activates from your Graveyard
+  * You discard as an effect
+  | m/s/t                 = 
+  * Destroys your opponent's face-up Monster Cards
+  * Destroys your opponent's face-up Spell Cards
+  * Destroys your opponent's face-up Trap Cards
+  * Destroys your opponent's Monster Cards
+  * Destroys your opponent's Spell Cards
+  * Destroys your opponent's Trap Cards
+  | summoning             = Special Summons from your Graveyard
+  | banished              = Banishes itself from Graveyard for cost
+  | misc                  = 
+  * Requires control of specific Level
+  * Requires control of specific Type
+  * Only 1 effect once per turn
+  | database_id           = 
   }}
