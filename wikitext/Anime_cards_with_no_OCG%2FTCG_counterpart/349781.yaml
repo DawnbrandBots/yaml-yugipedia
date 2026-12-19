@@ -5,11 +5,14 @@ wikitext: |-
   | image_ca      = ChainClose-OW.png
   | card_type     = Trap
   | property      = Counter
-  | text          = [[Activate]] only when a card on the [[field]] is [[destroy]]ed. Your opponent cannot activate any [[Spell Card|Spell]] or [[Trap Card]]s, until the [[End Phase]]. Spell and Trap Cards cannot be activated in response to this card's activation
+  | effect_types  = Activation requirement, Effect, Condition
+  | text          = [[Activate]] only when a card on the [[field]] is [[destroy]]ed. Your opponent cannot activate any [[Spell Card|Spell]] or [[Trap Card]]s, until the [[End Phase]]. Spell and Trap Cards cannot be activated in response to this card's activation.
   | ja_text       = フィールド上に存在するカードが破壊された時に発動する事ができる。<br />相手プレイヤーはこのターンのエンドフェイズ時まで魔法・罠カードを発動する事ができない。また、このカードの発動に対して魔法・罠カードを発動する事ができない。
   | appears_in_5d = 071, 072
   | decks         = Sherry LeBlanc
+  | action        = Activates if destroyed
   | m/s/t         = 
   * Prevents activation of your opponent's Spell Cards
   * Prevents activation of your opponent's Trap Cards
+  * Prevents responding to its activation
   }}
