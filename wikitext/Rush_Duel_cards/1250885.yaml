@@ -12,12 +12,23 @@ wikitext: |-
   | atk            = 300
   | def            = 0
   | requirement    = [[Battle position change|Change]] the [[battle position]] of this card.
-  | text           = [[Excavate]] the top 3 cards of your [[Main Deck|Deck]]. You can [[Add a card|add]] 1 excavated [[WIND]] [[Attribute]] [[Psychic]] [[Type]] [[Monster Card|monster]] and/or 1 [[Equip Spell Card]] to your [[hand]]. Place the other cards on the bottom of your Deck in any order. This turn, you cannot [[activate]] the [[effect]] of "Mug Rebab".
+  | text           = [[Excavate]] the top 3 cards of your [[Main Deck|Deck]]. You can [[Add a card|add]] 1 excavated [[WIND]] [[Attribute]] [[Psychic]] [[Type]] [[Monster Card|monster]] and/or 1 [[Equip Spell Card]] to your [[hand]]. Place the other cards on the bottom of your Deck in any order. This [[turn]], you cannot [[activate]] the [[effect]] of "Mug Rebab".
   | ja_requirement = 
   | ja_text        = 
   | jp_sets        = 
   RD/KP28-JP003; Shaman Bandit of the Ensemble; Common
   | mentions       = Mug Rebab
+  | supports       = 
+  * WIND
+  * Psychic
+  * Equip Spell Card
   | archseries     = Shaman Bandit
+  | action         = 
+  * Changes own battle position
+  * Changes battle positions for cost
+  * Excavates from the player's Deck
+  * Adds excavated cards to the hand
+  * Places excavated cards on the bottom of the Deck
+  | misc           = Only once per turn
   | database_id    = 
   }}

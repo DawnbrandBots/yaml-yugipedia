@@ -12,11 +12,27 @@ wikitext: |-
   | atk            = 1400
   | def            = 1400
   | requirement    = None
-  | text           = [[Equip]] this card to 1 [[face-up]] [[WIND]] [[Attribute]] [[Psychic]] [[Type]] [[monster]] on your [[field]] as an [[Equip Spell Card]] with the following [[effect]]. Then, if your opponent has 2 or less cards in their [[hand]], they [[Draw a card|draw]] 3 cards. ●The equipped monster gains 400 [[ATK]]/[[DEF]] and cannot be [[destroy]]ed by card [[effect]]s.
+  | text           = [[Equip]] this card to 1 [[face-up]] [[WIND]] [[Attribute]] [[Psychic]] [[Type]] [[monster]] on your [[field]] as an [[Equip Spell Card]] with the following [[effect]]. Then, if your opponent has 2 or less cards in their [[hand]], they [[Draw a card|draw]] 3 cards. ●The equipped monster gains 400 [[ATK]]/[[DEF]], and cannot be [[destroy]]ed by card effects.
   | ja_requirement = 
   | ja_text        = 
   | jp_sets        = 
   RD/KP28-JP007; Shaman Bandit of the Ensemble; Rare
+  | supports       = 
+  * WIND
+  * Psychic
   | archseries     = Shaman Bandit
+  | action         = 
+  * Equips self from field
+  * Your opponent draws cards
+  | stat_change    = 
+  * Equipped gains ATK
+  * Equipped gains DEF
+  | m/s/t          = 
+  * Treated as Equip Card
+  * Equipped cannot be destroyed by card effects
+  | fm_for         = Prodigy Phrase the Ode to the Colors of the Moon
+  | misc           = 
+  * Requires control of specific Attribute
+  * Requires control of specific Type
   | database_id    = 
   }}

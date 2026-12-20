@@ -12,11 +12,18 @@ wikitext: |-
   | atk            = 1000
   | def            = 600
   | requirement    = [[Send]] 1 card from your [[hand]] to the [[Graveyard]].
-  | text           = This [[turn]], this [[face-up]] card can be treated as 2 Tributes for the [[Tribute Summon]] of a [[WIND]] [[Attribute]] [[Psychic]] [[Type]] monster in [[Attack Position]]. Then, you can add 1 [[Level 7]] WIND Attribute Psychic Type monster from your Graveyard to your hand.
+  | text           = This [[turn]], this [[face-up]] card can be treated as 2 [[Tribute]]s for the [[Tribute Summon]] of a [[WIND]] [[Attribute]] [[Psychic]] [[Type]] [[monster]] in [[Attack Position]]. Then, you can [[Add a card|add]] 1 [[Level]] 7 WIND Attribute Psychic Type monster from your Graveyard to your hand.
   | ja_requirement = 
   | ja_text        = 
   | jp_sets        = 
   RD/KP28-JP006; Shaman Bandit of the Ensemble; Common
+  | supports       = 
+  * WIND
+  * Psychic
   | archseries     = Shaman Bandit
+  | action         = 
+  * Sends from hand to Graveyard for cost
+  * Adds from Graveyard to hand
+  | summoning      = Treated as multiple Tributes
   | database_id    = 
   }}
