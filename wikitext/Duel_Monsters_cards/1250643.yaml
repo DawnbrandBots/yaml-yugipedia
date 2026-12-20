@@ -22,7 +22,7 @@ wikitext: |-
   | password             = 
   | materials            = 2+ monsters, including a "Ki-sikil" or "Lil-la" monster
   | effect_types         = Trigger, Quick, Condition
-  | text                 = 2+ monsters, including a "[[Ki-sikil]]" or "[[Lil-la]]" monster<br />If this card is Special Summoned: You can Set any number of "[[Evil★Twin]]" Traps with different names from your Deck and/or GY. (Quick Effect): You can banish 1 "Evil★Twin" card from your GY and Tribute this card; Special Summon 1 "Evil★Twin" Link Monster from your Extra Deck, except a Link-4 DARK monster. You can only use 1 "Evil★Twins Ki-sikil & Lil-la Lilitu" effect per turn, and only once that turn.
+  | text                 = 2+ [[monster]]s, including a "[[Ki-sikil]]" or "[[Lil-la]]" monster<br />If this card is [[Special Summon]]ed: You can [[Set]] any number of "[[Evil★Twin]]" [[Trap]]s with different names from your [[Main Deck|Deck]] and/or [[GY]]. ([[Quick Effect]]): You can [[banish]] 1 "Evil★Twin" card from your GY and [[Tribute]] this card; [[Special Summon]] 1 "Evil★Twin" [[Link Monster]] from your [[Extra Deck]], except a Link-4 [[DARK]] monster. You can only use 1 "Evil★Twins Ki-sikil & Lil-la Lilitu" [[effect]] per turn, and only [[once per turn|once that turn]].
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -33,6 +33,7 @@ wikitext: |-
   | sc_text              = 
   | jp_sets              = 
   PASO-JP046; Pride and Soul; Ultra Rare, Secret Rare, Prismatic Secret Rare
+  | supports             = Link Monster
   | archseries           = 
   * Evil★Twin
   * Ki-sikil
@@ -41,5 +42,16 @@ wikitext: |-
   * Evil★Twin
   * Ki-sikil
   * Lil-la
+  | action               = 
+  * Activates upon Special Summon
+  * Sets from your Deck
+  * Sets from your Graveyard
+  * Tributes itself for cost
+  | summoning            = 
+  * 2+ Link Materials
+  * Requires archetype specific Link Materials
+  * Special Summons from your Extra Deck
+  | banished             = Banishes from Graveyard for cost
+  | misc                 = Only 1 effect once per turn
   | database_id          = 
   }}

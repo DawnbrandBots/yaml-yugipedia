@@ -22,7 +22,7 @@ wikitext: |-
   | def                  = 2200
   | password             = 
   | effect_types         = Ignition, Quick, Condition
-  | text                 = If this card is in your hand: You can target 1 "[[Ki-sikil]]" or "[[Lil-la]]" monster in your GY or banishment; shuffle it into the Deck, and if you do, Special Summon this card. During the Main Phase (Quick Effect): You can banish 1 "[[Live☆Twin]]" Spell or "[[Secret Password]]" from your GY and Tribute this card; Special Summon 1 "[[Evil★Twin]]" monster from your hand, Deck, or GY, ignoring its Summoning conditions. You can only use each effect of "Live☆Twins Ki-sikil & Lil-la" once per turn.
+  | text                 = If this card is in your [[hand]]: You can [[target]] 1 "[[Ki-sikil]]" or "[[Lil-la]]" [[monster]] in your [[GY]] or [[banishment]]; [[shuffle]] it into the [[Main Deck|Deck]], and if you do, [[Special Summon]] this card. During the [[Main Phase]] ([[Quick Effect]]): You can [[banish]] 1 "[[Live☆Twin]]" [[Spell]] or "[[Secret Password]]" from your GY and [[Tribute]] this card; Special Summon 1 "[[Evil★Twin]]" monster from your hand, Deck, or GY, [[ignoring its Summoning conditions]]. You can only use each [[effect]] of "Live☆Twins Ki-sikil & Lil-la" [[once per turn]].
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -43,5 +43,18 @@ wikitext: |-
   * Ki-sikil
   * Lil-la
   * Live☆Twin
+  | action               = 
+  * Activates from your hand
+  * Returns from your Graveyard to your Deck
+  * Returns from your banishment to your Deck
+  * Banishes from Graveyard for cost
+  * Tributes itself for cost
+  | summoning            = 
+  * Special Summons itself from your hand
+  * Special Summons from your hand
+  * Special Summons from your Deck
+  * Special Summons from your Graveyard
+  * Ignoring the Summoning conditions
+  | misc                 = Only once per turn
   | database_id          = 
   }}

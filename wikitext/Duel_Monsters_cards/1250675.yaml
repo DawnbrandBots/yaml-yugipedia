@@ -21,8 +21,9 @@ wikitext: |-
   | atk                  = 2000
   | def                  = 2500
   | password             = 
+  | materials            = 1 "Harpie Lady" monster + 1 Dragon-Type or WIND monster
   | effect_types         = Continuous, Continuous, Trigger, Condition
-  | text                 = 1 "[[Harpie Lady (archetype)|Harpie Lady]]" monster + 1 [[Dragon]] or [[WIND]] monster<br />For each "[[Harpie Lady]]" in your [[field]] and [[GY]], this card gains 300 [[ATK]], also it can make up to that many attacks on monsters during each [[Battle Phase]]. Other WIND and EARTH monsters you control cannot be [[destroyed]] by [[card effect]]s.  If this face-up [[Fusion Summon]]ed card in its owner's control leaves the field by an opponent's card: You can [[Special Summon]] 1 "[[Harpie Lady]]" from your GY. You can only use this effect of "Loyal Servant Harpie's Pet Dragon" once per turn.
+  | text                 = 1 "[[Harpie Lady (archetype)|Harpie Lady]]" monster + 1 [[Dragon]] or [[WIND]] monster<br />For each "[[Harpie Lady]]" in your [[field]] and [[GY]], this card gains 300 [[ATK]], also it can make up to that many attacks on monsters during each [[Battle Phase]]. Other [[WIND]] and [[EARTH]] monsters you control cannot be [[destroyed]] by [[card effect]]s. If this face-up [[Fusion Summon]]ed card in its owner's control leaves the field by an opponent's card: You can [[Special Summon]] 1 "Harpie Lady" from your GY. You can only use this effect of "Loyal Servant Harpie's Pet Dragon" once per turn.
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -34,7 +35,24 @@ wikitext: |-
   | jp_sets              = 
   PASO-JP032; Pride and Soul; Rare
   | mentions             = Harpie Lady
+  | supports             = 
+  * Dragon
+  * WIND
+  * EARTH
   | archseries           = Harpie
   | supports_archetypes  = Harpie Lady (archetype)
+  | action               = Activates if it leaves the field
+  | stat_change          = This card gains ATK
+  | m/s/t                = Prevents other cards being destroyed by card effects
+  | summoning            = 
+  * 2 Fusion Materials
+  * Requires archetype specific Fusion Materials
+  * Requires Type specific Fusion Materials
+  * Requires Attribute specific Fusion Materials
+  * Special Summons from your Graveyard
+  | attack               = Can make multiple attacks on monsters
+  | misc                 = 
+  * Requires control of specific card
+  * Only once per turn
   | database_id          = 
   }}

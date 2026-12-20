@@ -19,7 +19,7 @@ wikitext: |-
   | property             = Quick-Play
   | password             = 
   | effect_types         = Effect, Condition
-  | text                 = Activate 1 of these effects;<br />● Tribute 1 "[[The Winged Dragon of Ra (archetype)|The Winged Dragon of Ra]]" monster; gain LP equal to the ATK it had on the field, then you can Special Summon 1 "[[The Winged Dragon of Ra]]" from your GY, ignoring its Summoning conditions, and if you do, its ATK/DEF become 4000.<br />● Fusion Summon 1 "[[Sun God]]" Fusion Monster from your Extra Deck, by shuffling its materials from your GY into the Deck, but send it to the GY during the End Phase.<br />You can only activate 1 "Sun God Deunification" per turn.
+  | text                 = [[Activate]] 1 of these [[effect]]s;<br />● [[Tribute]] 1 "[[The Winged Dragon of Ra (archetype)|The Winged Dragon of Ra]]" [[monster]]; gain [[LP]] equal to the [[ATK]] it had on the [[field]], then you can [[Special Summon]] 1 "[[The Winged Dragon of Ra]]" from your [[GY]], [[ignoring its Summoning conditions]], and if you do, its ATK/[[DEF]] become 4000.<br />● [[Fusion Summon]] 1 "[[Sun God]]" [[Fusion Monster]] from your [[Extra Deck]], by [[shuffle|shuffling]] its [[material]]s from your GY into the [[Main Deck|Deck]], but [[send]] it to the GY during the [[End Phase]].<br />You can only activate 1 "Sun God Deunification" [[once per turn|per turn]].
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -31,9 +31,30 @@ wikitext: |-
   | jp_sets              = 
   PASO-JP060; Pride and Soul; 
   | mentions             = The Winged Dragon of Ra
-  | archseries           = Sun God
+  | supports             = Fusion Monster
+  | archseries           = 
+  * Sun God
+  * Ra (series)
   | supports_archetypes  = 
   * The Winged Dragon of Ra (archetype)
   * Sun God
+  | action               = 
+  * Tributes for cost
+  * Returns from your Graveyard to your Deck
+  * Uses cards in the player's Graveyard as Fusion Materials
+  * Returns Fusion Materials used in a Fusion Summon to Deck
+  * Sends from your field to your Graveyard
+  | stat_change          = 
+  * Changes ATK value
+  * Changes DEF value
+  | summoning            = 
+  * Special Summons from your Graveyard
+  * Ignoring the Summoning conditions
+  * Performs a Fusion Summon
+  | life_points          = You gain Life Points
+  | misc                 = 
+  * Variable effects
+  * Requires control of specific archetype
+  * Only once per turn
   | database_id          = 
   }}
