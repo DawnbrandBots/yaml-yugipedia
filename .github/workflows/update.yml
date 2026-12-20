@@ -38,6 +38,7 @@ jobs:
         run: python3 src/incremental.py src/categories.txt "$SINCE"
       - name: Query Semantic MediaWiki
         working-directory: semantic-mediawiki
+        continue-on-error: true
         run: ../src/smw.sh
       - id: commit
         uses: DawnbrandBots/.github/actions/commit-push@main
