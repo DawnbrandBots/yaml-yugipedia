@@ -16,10 +16,10 @@ wikitext: |-
   | ko_name              = 
   | ko_rr_name           = 
   | sc_name              = 
-  | image                = FingerGame-27PR-JP-OP.png
+  | image                = FingerGame-27PR-JP-NPR.png
   | card_type            = Spell
   | property             = Normal
-  | password             = 
+  | password             = 10194009
   | effect_types         = Effect, Condition
   | text                 = Each player places 2 cards from their [[Main Deck|Deck]] on top of their Deck in any order, then they [[declare]] a number from 0 to 4, then they [[excavate]] the top 2 cards of their Deck. The player(s) whose declared number is the same as the number of [[monsters]] among all 4 excavated cards [[Add a card|adds]] 1 of their excavated cards to their [[hand]], also they place the other on the bottom of their Deck. The player(s) whose declared number is not the same places their excavated cards on the bottom of their Deck in any order. You can only [[activate]] 1 "Finger Game" per turn.
   | fr_text              = 
@@ -27,7 +27,7 @@ wikitext: |-
   | it_text              = 
   | pt_text              = 
   | es_text              = 
-  | ja_text              = 
+  | ja_text              = このカード名のカードは１ターンに１枚しか発動できない。①：お互いはそれぞれ自身のデッキからカード２枚を選び、好きな順番でデッキの上に置く。その後、お互いはそれぞれ０・１・２・３・４のいずれかの数字を宣言する。さらにお互いにデッキの上からカードを２枚めくる。その４枚の中のモンスターの数と同じ数を宣言したプレイヤーは、自身がめくったカードの中から１枚を選んで手札に加える。もう１枚をデッキの一番下に戻す。それ以外のプレイヤーは、めくったカードを好きな順番でデッキの下に戻す。
   | ko_text              = 
   | sc_text              = 
   | jp_sets              = 
@@ -40,5 +40,5 @@ wikitext: |-
   * Adds excavated cards to the hand
   * Places excavated cards on the bottom of the Deck
   | misc                 = Only once per turn
-  | database_id          = 
+  | database_id          = 24325
   }}
