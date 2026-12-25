@@ -3,39 +3,41 @@ wikitext: |-
   {{Unofficial name|English}}
   {{Unofficial lore|English}}
   {{CardTable2
-  | fr_name             = 
-  | de_name             = 
-  | it_name             = 
-  | pt_name             = 
-  | es_name             = 
-  | ja_name             = {{Ruby|光帰なる王選|セネトスウト・セテプ}}
-  | romaji_name         = Senetosuuto Setepu
-  | translated_name     = Senet Swt Sth
-  | ko_name             = 
-  | ko_rr_name          = 
-  | sc_name             = 塞尼特・归光之王选
-  | image               = ZenetSwtSth-PASO-JP-OP.png
-  | card_type           = Spell
-  | property            = Normal
-  | password            = 
-  | effect_types        = Effect, Ignition-like, Condition
-  | text                = Show 1 [[Normal Monster Card]] in your [[hand]], [[Main Deck|Deck]], [[face-up]] [[field]], or [[GY]], then [[return]] 1 "[[Zenet]]" card you [[control]] or 1 card your opponent controls to the hand/[[Extra Deck]], then if you showed a card in your hand by this [[effect]], you can return 1 card your opponent controls to the hand. You can [[banish]] this card from your GY; [[Special Summon]] 1 "Zenet" monster from your hand or GY. You can only use each effect of "Zenet Swt Sth" [[once per turn]].
-  | fr_text             = 
-  | de_text             = 
-  | it_text             = 
-  | pt_text             = 
-  | es_text             = 
-  | ja_text             = 
-  | ko_text             = 
-  | sc_text             = 此卡名的①②效果1回合仅可各使用1次。①：挑选自己手牌・牌组・场上（表侧表示）・墓地的1张通常怪兽卡给双方确认。然后，将自己场上的1张“塞尼特”卡或对手场上的1张卡放回手牌・额外牌组。以此效果确认了手牌的卡的情况下，进而可将对手场上的1张卡放回手牌。②：将墓地的此卡除外可以发动。从自己手牌・墓地将1只“塞尼特”怪兽特殊召唤。
-  | jp_sets             = 
+  | fr_name              = 
+  | de_name              = 
+  | it_name              = 
+  | pt_name              = 
+  | es_name              = 
+  | ja_name              = {{Ruby|光帰なる王選|セネトスウト・セテプ}}
+  | romaji_name          = Senetosuuto Setepu
+  | base_romaji_name     = Kōkinaru Ōsen
+  | translated_name      = Senet Swt Sth
+  | base_translated_name = Selection of the King's Return to Light
+  | ko_name              = 
+  | ko_rr_name           = 
+  | sc_name              = 塞尼特・归光之王选
+  | image                = ZenetSwtSth-PASO-JP-OP.png
+  | card_type            = Spell
+  | property             = Normal
+  | password             = 
+  | effect_types         = Effect, Ignition-like, Condition
+  | text                 = Show 1 [[Normal Monster Card]] in your [[hand]], [[Main Deck|Deck]], [[face-up]] [[field]], or [[GY]], then [[return]] 1 "[[Zenet]]" card you [[control]] or 1 card your opponent controls to the hand/[[Extra Deck]], then if you showed a card in your hand by this [[effect]], you can return 1 card your opponent controls to the hand. You can [[banish]] this card from your GY; [[Special Summon]] 1 "Zenet" monster from your hand or GY. You can only use each effect of "Zenet Swt Sth" [[once per turn]].
+  | fr_text              = 
+  | de_text              = 
+  | it_text              = 
+  | pt_text              = 
+  | es_text              = 
+  | ja_text              = 
+  | ko_text              = 
+  | sc_text              = 此卡名的①②效果1回合仅可各使用1次。①：挑选自己手牌・牌组・场上（表侧表示）・墓地的1张通常怪兽卡给双方确认。然后，将自己场上的1张“塞尼特”卡或对手场上的1张卡放回手牌・额外牌组。以此效果确认了手牌的卡的情况下，进而可将对手场上的1张卡放回手牌。②：将墓地的此卡除外可以发动。从自己手牌・墓地将1只“塞尼特”怪兽特殊召唤。
+  | jp_sets              = 
   PASO-JP063; Pride and Soul; 
-  | sc_sets             = 
+  | sc_sets              = 
   PASO-SC063; Pride and Soul; 
-  | supports            = Normal Monster
-  | archseries          = Zenet
-  | supports_archetypes = Zenet
-  | action              = 
+  | supports             = Normal Monster
+  | archseries           = Zenet
+  | supports_archetypes  = Zenet
+  | action               = 
   * Shows cards from the player's hand
   * Shows cards from the player's Deck
   * Shows cards from the player's field
@@ -45,12 +47,12 @@ wikitext: |-
   * Returns from your opponent's field to your opponent's hand
   * Returns from your opponent's field to your opponent's Extra Deck
   * Activates from your Graveyard
-  | summoning           = 
+  | summoning            = 
   * Special Summons from your hand
   * Special Summons from your Graveyard
-  | banished            = Banishes itself from Graveyard for cost
-  | misc                = 
+  | banished             = Banishes itself from Graveyard for cost
+  | misc                 = 
   * Requires control of specific archetype
   * Only once per turn
-  | database_id         = 
+  | database_id          = 
   }}
