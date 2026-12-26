@@ -24,12 +24,12 @@ wikitext: |-
   "'''Reindsurm'''" (リインゼルム ''Riinzerumu'') is an archetype of [[Insect]] [[Ritual Monster]]s with various [[Attribute]]s introduced in ''[[Immortal Phoenix]]''.
 
   ==Design==
-  All members of this archetype are Insect monsters that have resemblance to [[Dragon|Dragons]]. It is implied that the Level 4 members are parasitic Insects who use Dragon's corpses to gestate and metamorphose into their stronger Level 8 forms. This is reference in their effects, the level 4 members using fallen Dragon monsters in the Graveyards as material for their effect to [[Ritual Summon]], and in the effect of Giriakarma (''see below'').
+  All members of this archetype are Insect monsters that have resemblance to [[Dragon|Dragons]]. It is implied that the Level 4 members are parasitic Insects who use Dragon's corpses to gestate and metamorphose into their stronger Level 8 & 12 forms. This is reference in their effects, the level 4 members using fallen Dragon monsters in the Graveyards as material for their effect to [[Ritual Summon]], and in the effect of Giriakarma (''see below'').
 
   This archetype appears to be partially inspired by "[[Javelin Beetle]]", the only Insect Ritual monster to predate them; as in the ''[[Yu-Gi-Oh! The Duelists of the Roses]]'', "[[Javelin Beetle (DOR)|Javelin Beetle]]" featured an anti-Dragon monster effect: gaining 600 ATK/DEF when battling a [[Dragon]] monster. Its retrained counterpart, "[[Javelin Beetle of the Alliance]]", also debuted alongside "Reindsurm" in ''Immortal Phoenix'', with an effect that synergizes with them.
 
   ==Members==
-  The archetype's monster lineup is composed of Level 4 and 8 Ritual Monsters. Each Level 8 "Reindsurm" monster has a corresponding Level 4 monster with an opposite Attribute (e.g. [[DARK]] and [[LIGHT]]) and equal [[DEF]]. The [[ATK]] of the Level 8 "Reindsurm" monsters is the sum of their corresponding Level 4 monster's ATK and DEF.
+  The archetype's monster lineup is composed of Level 4 and 8 Ritual Monsters. Each Level 8 & 12 "Reindsurm" monster has a corresponding Level 4 monster with an opposite Attribute (e.g. [[DARK]] and [[LIGHT]]) and equal [[DEF]]. The [[ATK]] of the Level 8 "Reindsurm" monsters is the sum of their corresponding Level 4 monster's ATK and DEF. The ATK of the Level 12 however is the sum of their corresponding Level 4 monster's ATK x2 + DEF.
 
   {| class="wikitable" 
   |- style="font-weight:bold;"
@@ -45,26 +45,26 @@ wikitext: |-
   | Graveyard Effect
   |-
   | rowspan="3" style="text-align:center;" | 4
-  | style="font-weight:bold;" | [[Reindsurm Amurusa|Amurusa]]
-  | [[WIND]]
-  | 1000
-  | 2200
-  | Can add 2 non-WIND "Reindsurm" monsters from Deck to hand
-  | N/A
-  | rowspan="3" | If sent to the GY, except by battle, the player can Ritual Summon an Insect monster from the hand by Tributing monsters from the hand or field, and/or shuffling Insect/Dragon monsters from the GY into the Deck.
-  |-
   | style="font-weight:bold;" | [[Reindsurm Luvian|Luvian]]
   | [[WATER]]
   | 1900
   | 1100
   | Can add 2 "Reindsurm" Spells/Traps from Deck to hand
   | N/A
+  | rowspan="3" | If sent to the GY, except by battle, the player can Ritual Summon an Insect monster from the hand by Tributing monsters from the hand or field, and/or shuffling Insect/Dragon monsters from the GY into the Deck.
   |-
   | style="font-weight:bold;" | [[Reindsurm Carcasas|Carcasas]]
   | [[LIGHT]]
   | 2000
   | 1300
   | Can send 2 "Reindsurm" cards from Deck to GY
+  | N/A
+  |-
+  | style="font-weight:bold;" | [[Reindsurm Amurusa|Amurusa]]
+  | [[WIND]]
+  | 1000
+  | 2200
+  | Can add 2 non-WIND "Reindsurm" monsters from Deck to hand
   | N/A
   |-
   | rowspan="2" style="text-align:center;" | 8
@@ -83,6 +83,15 @@ wikitext: |-
   | N/A
   | When the opponent activates a monster effect on field or GY while this Ritual Summoned card is on the field, the player can negate the effect activation, then shuffle 1 monster on the opponent's field and 1 monster in the opponent's GY into the Deck, then its ATK doubles if either shuffled monster was a Dragon monster.
   | If this card and a LIGHT "Reindsurm" monster are in the GY, this card can be added to the hand.
+  |-
+  | rowspan="1" style="text-align:center;" | 12
+  | style="font-weight:bold;" | [[Reindsurm Garolzakia|Garolzakia]]
+  | [[EARTH]]
+  | 4200
+  | 2200
+  | Can shuffle up to 2 cards from opponent's field and/or GY into the Deck, if either was a Dragon, opponent cannot activate Dragon effects for the rest of this turn. 
+  | N/A
+  | If this Ritual Summoned card is sent to the GY: You can shuffle it into the Deck, and if you do, Special Summon 1 Level 8 or lower "Reindsurm" Ritual Monster from your hand or Deck (this is treated as a Ritual Summon).
   |}
 
   ==Playstyle==
