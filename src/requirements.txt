@@ -16,7 +16,7 @@ httpcore2==2.18.1
     # via httpx2
 httpx2[http2]==2.18.1
     # via -r requirements.in
-hyperframe==6.1.0
+hyperframe==6.2.1
     # via h2
 idna==3.22
     # via
