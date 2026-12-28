@@ -12,9 +12,9 @@ h2==4.4.1
     # via httpx2
 hpack==4.2.0
     # via h2
-httpcore2==2.18.1
+httpcore2==2.18.2
     # via httpx2
-httpx2[http2]==2.18.1
+httpx2[http2]==2.18.2
     # via -r requirements.in
 hyperframe==6.2.1
     # via h2
