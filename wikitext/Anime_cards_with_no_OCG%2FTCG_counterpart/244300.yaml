@@ -3,13 +3,14 @@ wikitext: |-
   {{Anime card
   | ja_name       = シールド・フィン
   | romaji_name   = Shīrudo Fin
-  | it_name       = Scudo Pinna<br />Pinna Scudo (Ep. 69 1st Airing only)
+  | it_name       = Scudo Pinna
+  Pinna Scudo<ref>{{episode|Yu-Gi-Oh! ZEXAL|69}} (first airing)</ref>
   | ja_image      = ShieldFin-JP-Anime-ZX.png
   | image_nc      = ShieldFin-JP-Anime-ZX-NC.jpg
   | card_type     = Spell
   | property      = Equip
-  | effect_types  = Trigger-like
-  | text          = When a card or [[Card effect|effect]] is [[activate]]d during the [[Battle Phase]]: You can reduce the [[original ATK]] of the [[equip]]ped [[Monster Card|monster]] to 0, and if you do, it cannot be [[destroyed by battle]], until the [[End Phase]].
+  | effect_types  = Quick-like
+  | text          = During either player's [[Battle Phase]], when a card or [[effect]] is [[activate]]d: You can make the [[equip]]ped [[Monster Card|monster]]'s [[Original ATK and DEF|original ATK]] become 0 (until the [[End Phase]] of this [[turn]]), and if you do, the equipped monster cannot be [[destroyed by battle]] this turn.
   | ja_text       = バトルフェイズ中にカードの効果が発動した時、以下の効果を発動できる。このターンのエンドフェイズ時まで、装備モンスターの元々の攻撃力は０になり、このターン装備モンスターは戦闘では破壊されない。
   | appears_in_zx = 069, 070
   | decks         = Reginald Kastle
@@ -19,3 +20,6 @@ wikitext: |-
   * Changes original ATK
   | attack        = Equipped cannot be destroyed by battle
   }}
+
+  == References ==
+  <references />

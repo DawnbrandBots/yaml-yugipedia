@@ -36,13 +36,17 @@ wikitext: |-
   | sc_sets              = 
   PASO-SC026; Pride and Soul; 
   | archseries           = Behemoth
-  | action               = Activates from your hand
+  | action               = 
+  * Activates from your hand
+  * Activates from your Graveyard
   | summoning            = 
   * Special Summons itself from your hand
   * Special Summons itself from your Graveyard
   | stat_change          = 
   * Changes own ATK value
   * Changes own DEF value
+  * Reduces ATK to 0
+  * Reduces DEF to 0
   | misc                 = Only once per Duel
   | database_id          = 
   }}

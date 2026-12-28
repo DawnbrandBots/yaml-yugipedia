@@ -38,7 +38,21 @@ wikitext: |-
   | sc_sets              = 
   PASO-SC028; Pride and Soul; 
   | mentions             = Reindsurm Conquest
+  | supports             = Ritual Monster
+  | anti-supports        = Dragon
   | archseries           = Reindsurm
   | supports_archetypes  = Reindsurm
+  | action               = 
+  * Activates upon Ritual Summon
+  * Returns from your opponent's field to your opponent's Deck
+  * Returns from your opponent's Graveyard to your opponent's Deck
+  * Activates if sent to the Graveyard
+  * Returns itself from Graveyard to Deck
+  | m/s/t                = Prevents activation of your opponent's Effect Monsters
+  | summoning            = 
+  * Special Summons from your hand
+  * Special Summons from your Deck
+  * Treats Special Summon as Ritual Summon
+  | misc                 = Only once per turn
   | database_id          = 
   }}
