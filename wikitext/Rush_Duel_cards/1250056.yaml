@@ -8,7 +8,7 @@ wikitext: |-
   | image          = DiscipleofVampire-RDKP28-JP-OP.png
   | card_type      = Trap
   | property       = Normal
-  | requirement    = When your opponent [[Normal Summon]]s a [[monster]] while you have 3 or more [[DARK]] [[Attribute]] [[Zombie]] [[Type]] [[monsters]] in your Graveyard or you have "[[Vampire Lord (Rush Duel)|Vampire Lord]]" or "[[Vampire Lady (Rush Duel)|Vampire Lady]]" in your Graveyard.
+  | requirement    = When your opponent [[Normal Summon]]s a [[monster]] while you have 3 or more [[DARK]] [[Attribute]] [[Zombie]] [[Type]] monsters in your [[Graveyard]] or you have "[[Vampire Lord (Rush Duel)|Vampire Lord]]" or "[[Vampire Lady (Rush Duel)|Vampire Lady]]" in your Graveyard.
   | text           = Change 1 monster on your opponent's [[field]] to [[face-down]] [[Defense Position]].
   | ja_requirement = 
   | ja_text        = 
@@ -17,6 +17,13 @@ wikitext: |-
   | mentions       = 
   * Vampire Lord (Rush Duel)
   * Vampire Lady (Rush Duel)
+  | supports       = 
+  * DARK
+  * Zombie
   | archseries     = Vampire (Rush Duel)
+  | action         = 
+  * Activates upon Normal Summon
+  * Changes battle positions
+  * Flips your opponent's monsters face-down
   | database_id    = 
   }}

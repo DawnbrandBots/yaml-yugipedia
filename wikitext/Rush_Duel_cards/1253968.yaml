@@ -11,7 +11,7 @@ wikitext: |-
   | level          = 8
   | atk            = 2400
   | def            = 1500
-  | condition      = You can [[Tribute Summon]] this card in [[Attack Position]] by Tributing 1 [[DARK]] [[Attribute]] [[monster]].
+  | condition      = You can [[Tribute Summon]] this card in [[Attack Position]] by [[Tributing]] 1 [[DARK]] [[Attribute]] [[monster]].
   | requirement    = You have "[[Vampire Lord (Rush Duel)|Vampire Lord]]" or "[[Vampire Lady (Rush Duel)|Vampire Lady]]" in your [[Graveyard]] during a [[turn]] you have not [[activate]]d the [[effect]] of "Vampire Origin".
   | text           = [[Special Summon]] 1 [[Level]] 8 or lower monster with 800 or more [[DEF]] from either Graveyard [[face-up]] to your [[field]].
   | ja_condition   = 
@@ -22,6 +22,15 @@ wikitext: |-
   | mentions       = 
   * Vampire Lord (Rush Duel)
   * Vampire Lady (Rush Duel)
+  * Vampire Origin
+  | supports       = DARK
   | archseries     = Vampire (Rush Duel)
+  | summoning      = 
+  * Normal Summon with 1 Tribute
+  * Special Summons from your Graveyard
+  * Special Summons from your opponent's Graveyard to your field
+  | misc           = 
+  * Requires control of specific Attribute
+  * Only once per turn
   | database_id    = 
   }}
