@@ -4,12 +4,14 @@ wikitext: |-
   | fr_name         = Le Six
   | de_name         = Diese Sechs
   | it_name         = Quel Sei
-  | ko_name         = 엉터리
   | pt_name         = Que Droga!
   | es_name         = Esos Seis
   | ja_name         = {{Ruby|出|で}}たら{{Ruby|目|め}}
   | romaji_name     = Detarame
   | translated_name = Ridiceulous
+  | ko_name         = 엉터리
+  | sc_name         = 胡骰乱掷
+  | sc_translated_name = Random Dice Throwing
   | image           = ThatSix-DUEA-EN-SP-1E.png
   | card_type       = Trap
   | property        = Continuous
@@ -23,6 +25,7 @@ wikitext: |-
   | es_text         = Cada vez que un jugador lanza uno o más dados, puedes elegir el resultado de 1 dado, y aplicar el efecto apropiado, basándote en el resultado.<br />● 1, 3 ó 5: El resultado del dado se trata como 6.<br />● 2, 4 ó 6: El resultado del dado se trata como 1.
   | ja_text         = ①：このカードが魔法＆罠ゾーンに存在する限り、自分または相手がサイコロを振った場合、その内１つの目を以下の目として適用できる。<br />●１・３・５が出た場合：６として扱う。<br />●２・４・６が出た場合：１として扱う。
   | ko_text         = ① : 이 카드가 마법 & 함정 존에 존재하는 한, 자신 또는 상대가 주사위를 던졌을 경우, 그 중 1개의 눈을 이하의 눈으로 적용할 수 있다.<br />● 1 / 3 / 5가 나왔을 경우 : 6으로 취급한다.<br />● 2 / 4 / 6이 나왔을 경우 : 1로 취급한다.
+  | sc_text         = ①：只要此卡存在于魔法与陷阱区域，自己或对手掷骰子的情况下，其中的1个数字可作为以下的数字适用。<br />●掷出1・3・5的情况下：视为6。<br />●掷出2・4・6的情况下：视为1。
   | en_sets         = 
   DUEA-EN080; Duelist Alliance; Short Print
   | fr_sets         = 
@@ -41,6 +44,8 @@ wikitext: |-
   DUEA-JA080; Duelist Alliance; Normal Rare
   | kr_sets         = 
   DUEA-KR080; Duelist Alliance; Normal Rare
+  | sc_sets         = 
+  27UP-SC120; Ultimate Tournament Pack Vol.1; Normal Parallel Rare
   | supports        = Die roll
   | anti-supports   = Die roll
   | action          = Changes die roll result

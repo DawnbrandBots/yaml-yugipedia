@@ -4,11 +4,12 @@ wikitext: |-
   | fr_name      = Forteresse Arsenal Dimensionnelle
   | de_name      = Dimensionsfestungswaffe
   | it_name      = Arma Fortezza Dimensionale
-  | ko_name      = 차원요새 병기
   | pt_name      = Arma Fortaleza Dimensional
   | es_name      = Arma de la Fortaleza Dimensional
   | ja_name      = {{Ruby|次|じ}}{{Ruby|元|げん}}{{Ruby|要|よう}}{{Ruby|塞|さい}}{{Ruby|兵|へい}}{{Ruby|器|き}}
   | romaji_name  = Jigen Yōsai Heiki
+  | ko_name      = 차원요새 병기
+  | sc_name      = 次元要塞兵器
   | image        = DimensionFortressWeapon-OP13-EN-C-UE.png
   | attribute    = DARK
   | types        = Machine / Effect
@@ -25,6 +26,7 @@ wikitext: |-
   | es_text      = Ningún jugador puede mandar al Cementerio cartas en el Deck Principal.
   | ja_text      = このカードがフィールド上に表側表示で存在する限り、お互いにデッキからカードを墓地へ送る事はできない。
   | ko_text      = 이 카드가 필드 위에 앞면 표시로 존재하는 한, 서로 덱에서 카드를 묘지로 보낼 수 없다.
+  | sc_text      = ①：只要此卡存在于怪兽区域，双方不可从牌组将卡送至墓地。
   | en_sets      = 
   CRMS-EN033; Crimson Crisis; Super Rare
   OP13-EN015; OTS Tournament Pack 13; Common
@@ -51,10 +53,12 @@ wikitext: |-
   | jp_sets      = 
   CRMS-JP033; Crimson Crisis; Normal Rare
   DE03-JP089; Duelist Edition Volume 3; Common
-  | kr_sets      = 
-  CRMS-KR033; Crimson Crisis; Normal Rare
   | ae_sets      = 
   CRMS-AE033; Crimson Crisis; Normal Rare
+  | kr_sets      = 
+  CRMS-KR033; Crimson Crisis; Normal Rare
+  | sc_sets      = 
+  27UP-SC112; Ultimate Tournament Pack Vol.1; Normal Parallel Rare
   | action       = Prevents sending cards from Deck to Graveyard
   | database_id  = 8028
   }}
