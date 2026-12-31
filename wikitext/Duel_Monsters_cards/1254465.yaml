@@ -8,12 +8,12 @@ wikitext: |-
   | it_name              = 
   | pt_name              = 
   | es_name              = 
-  | ja_name              = ねりきりくん～冬の味覚“椿”～
-  | romaji_name          = 
-  | translated_name      = 
+  | ja_name              = ねりきりくん～{{Ruby|冬|ふゆ}}の{{Ruby|味覚|すがた}}“{{Ruby|椿|つばき}}”～
+  | romaji_name          = Nerikiri-kun ~Fuyu no Sugata "Tsubaki"~
+  | translated_name      = Nerikiri-kun ~Winter Form "Camellia"~
   | ko_name              = 
   | ko_rr_name           = 
-  | sc_name              = 
+  | sc_name              = 练切君～冬之味觉“椿”～
   | image                = NerikirikunTheTasteofWinterCamellia-PASO-JP-OP.png
   | attribute            = WIND
   | types                = Plant / Flip / Effect
@@ -30,8 +30,26 @@ wikitext: |-
   | es_text              = 
   | ja_text              = 
   | ko_text              = 
-  | sc_text              = 
+  | sc_text              = 此卡名的③效果1回合仅可使用1次。①：此卡反转的情况下可以发动。将对手场上的守备表示怪兽全部破坏。②：只要此卡存在于怪兽区域，可攻击的对手怪兽必须攻击，自己的反转怪兽1回合各仅1次不会因战斗被破坏。③：此卡被送至墓地的情况下可以发动。解放自己手牌・场上的1只反转怪兽，将此卡以表侧攻击表示或里侧守备表示特殊召唤。
   | jp_sets              = 
   PASO-JP025; Pride and Soul; 
+  | sc_sets              = 
+  PASO-SC025; Pride and Soul; 
+  | supports             = Flip monster
+  | related_to_archseries = WAKE CUP!
+  | action               = 
+  * Activates upon being flipped face-up
+  * Activates if sent to the Graveyard
+  * Tributes as an effect
+  | m/s/t                = Destroys your opponent's Defense Position Monster Cards
+  | summoning            = 
+  * Special Summons itself from your Graveyard
+  * Special Summons itself face-down
+  | attack               = 
+  * Must attack
+  * Prevents other cards being destroyed by battle
+  | misc                 = 
+  * Requires control of specific Monster type
+  * Only once per turn
   | database_id          = 
   }}
