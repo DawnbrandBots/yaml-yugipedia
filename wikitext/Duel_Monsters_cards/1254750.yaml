@@ -8,18 +8,18 @@ wikitext: |-
   | it_name              = 
   | pt_name              = 
   | es_name              = 
-  | ja_name              = 一二三祝詞
-  | romaji_name          = 
+  | ja_name              = {{Ruby|一二三|ひふみ}}{{Ruby|祝詞|のりと}}
+  | romaji_name          = Hifumi Norito
   | translated_name      = 
   | ko_name              = 
   | ko_rr_name           = 
-  | sc_name              = 
+  | sc_name              = 一二三祝词
   | image                = HifumiNorito-PASO-JP-OP.png
   | card_type            = Spell
   | property             = Field
   | password             = 
-  | effect_types         = Continuous-like, Trigger-like
-  | text                 = The first time this card would be [[destroy]]ed by card [[effect]] each [[turn]], it is not [[destroy]]ed. [[Once per turn]], at the start of the [[Main Phase 1]] or [[Main Phase 2|2]]: The [[turn player]] can declare 1 card name; they roll a six-sided die 3 times and apply this effect based of the results.<br />● 1, 2, & 3: Their [[LP]] are halved.<br />● 4, 5, & 6: Their LP are doubled.<br />● All the same: They [[Draw a card|draw]] 3 cards, or if the results were all 1, they draw 5 cards instead.<br />● 2 were the same: They [[Add a card|add]] 1 declared card from their [[Main Deck|Deck]] to their hand.<br />● Anything else: It becomes the [[End Phase]] of this turn.
+  | effect_types         = Continuous-like, Ignition-like
+  | text                 = The first time this card would be [[destroy]]ed by card [[effect]] each [[turn]], it is not [[destroy]]ed. [[Once per turn]], at the start of the [[Main Phase 1]] or [[Main Phase 2|2]]: The [[turn player]] can declare 1 card name; they roll a six-sided die 3 times and apply this effect based on the results.<br />● 1, 2, & 3: Their [[LP]] are halved.<br />● 4, 5, & 6: Their LP are doubled.<br />● All the same: They [[Draw a card|draw]] 3 cards, or if the results were all 1, they draw 5 cards instead.<br />● 2 were the same: They [[Add a card|add]] 1 declared card from their [[Main Deck|Deck]] to their hand.<br />● Anything else: It becomes the [[End Phase]] of this turn.
   | fr_text              = 
   | de_text              = 
   | it_text              = 
@@ -27,8 +27,32 @@ wikitext: |-
   | es_text              = 
   | ja_text              = 
   | ko_text              = 
-  | sc_text              = 
+  | sc_text              = ①：场上的此卡1回合仅1次不会因效果被破坏。②：双方玩家1回合1次，在自身的主要阶段1・2开始时，宣言1个卡名可以发动。掷3次骰子，根据掷出的数字组合适用以下效果。<br />●1・2・3：自己的LP变为一半。<br />●4・5・6：自己的LP变为两倍。<br />●全部相同：自己抽3张。全部为1的情况下，作为代替自己抽5张。<br />●2个相同：从牌组将1张所宣言的卡加入手牌。<br />●上述以外的组合：直接变为此回合的结束阶段。
   | jp_sets              = 
   PASO-JP070; Pride and Soul; 
+  | sc_sets              = 
+  PASO-SC070; Pride and Soul; 
+  | action               = 
+  * Declares a card name
+  * You draw cards
+  * Your opponent draws cards
+  * Adds from Deck to hand
+  * Adds from your opponent's Deck to your opponent's hand
+  * Ends your turn
+  * Ends your opponent's turn
+  | m/s/t                = Cannot be destroyed by card effects
+  | life_points          = 
+  * Halves the player's LP
+  * You lose Life Points
+  * Halves the opponent's LP
+  * Your opponent loses Life Points
+  * You gain Life Points
+  * Your opponent gains Life Points
+  | misc                 = 
+  * Limited activations
+  * At the start of Main Phase 1
+  * At the start of Main Phase 2
+  * Die roll
+  * Variable effects
   | database_id          = 
   }}
