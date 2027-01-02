@@ -3,8 +3,8 @@ wikitext: |-
   {{stub}}
   {{Infobox archseries
   | cut_from_names = true
-  | image          = ElfnoteJunePride-OW.png
-  | caption        = "[[Elfnote Tinia|Tinia]]", "[[Elfnote Lucina|Lucina]]", and "[[Elfnote Fortuna|Fortuna]]" in the artwork of "[[Elfnote June Pride]]"
+  | image          = ArsMagnaElfnote-OW.png
+  | caption        = "[[Elfnote Fortuna|Fortuna]]", "[[Elfnote Lucina|Lucina]]", "[[Elfnote Regina|Regina]]", and "[[Elfnote Tinia|Tinia]]" in the artwork of "[[Ars Magna Elfnote]]"
   | ja_name        = エルフェンノーツ
   | romaji         = Erufennōtsu
   | trans          = Elfennotes
@@ -25,7 +25,7 @@ wikitext: |-
   * ''[[Immortal Phoenix]]''
   }}
 
-  "'''Elfnote'''", known as "'''Elfennotes'''" (エルフェンノーツ ''Erufennōtsu'') in Japan, is an archetype of Level 6 [[Spellcaster]] [[Effect Monster]]s of varying [[Attribute]]s and [[Synchro Monster]]s introduced in ''[[Burst Protocol]]''. It is connected to the "[[Power Patron]]", "[[Artmage]]", "[[DoomZ]]", and "[[Ars Magna]]" archetypes through the lore surrounding "Medius the Pure".
+  "'''Elfnote'''", known as "'''Elfennotes'''" (エルフェンノーツ ''Erufennōtsu'') in Japan, is an archetype of [[Spellcaster]] monsters introduced in ''[[Burst Protocol]]''. It is connected to the "[[Power Patron]]", "[[Artmage]]", "[[DoomZ]]", and "[[Ars Magna]]" archetypes through the lore surrounding "[[Medius the Pure]]".
 
   == Lore ==
   {{Main|The Valuable Book EX 6 card storylines#No. 1: The Proxy War of the Gods}}
@@ -33,66 +33,52 @@ wikitext: |-
   == Design ==
   Most "Elfnote" monsters are female elves with fairy and flower motifs. "Strelitzia" is described as their Great [[wikipedia:Erlking|Erlking]], corrupted by "[[Junora the Power Patron of Tuning]]".
 
-  Except for "[[Elfnote Power Patron]]", members of the archetype derived their names from flowers, with the elves' names also resembling those of Roman goddesses. They are also associated with different colors.
+  These elves seem to derive their names from flowers, while also resembling those of Roman goddesses (except for Regina, whose name is "queen" in Latin). They are also associated with the colors of their Attributes and, through their Japanese names, a natural element related to that Attribute or color that (apart from Tinia's) is considered [[wiktionary:花鳥風月|one of the beauties of nature in Japanese culture]].
 
   {| class="wikitable"
-  ! colspan=2 | Monster
+  ! Monster
+  ! Attribute
   ! Color
   ! Flower
   ! Goddess
-  |-
-  | colspan=2 | [[Elfnote Power Patron|Power Patron]]
-  | Rainbow
-  | –
-  | –
-  |-
-  |-
-  | colspan=2 | [[Elfnote Seraphim Strelitzia|Seraphim Strelitzia]]
-  | Rainbow
-  | [[wikipedia:Strelitzia|Strelitzia]]
-  | –
-  |-
-  | [[Elfnote Tinia|Tinia]]
-  | rowspan=3 | [[Elfnote June Pride|June Pride]]
-  | style="background-color:#88F" | Blue
-  | ''[[wikipedia:Downingia yina|Downingia yina]]''
-  | [[wikipedia:Diana (mythology)|Diana]]
-  |-
-  | [[Elfnote Fortuna|Fortuna]]
-  | style="background-color:#FF8" | Yellow
-  | [[wikipedia:Peony|Luna Fortuna]]
-  | [[wikipedia:Fortuna|Fortuna]]
+  ! Element
   |-
   | [[Elfnote Lucina|Lucina]]
+  | [[FIRE]]
   | style="background-color:#F88" | Red
   | [[wikipedia:Azalea|Lucina Azalea]]
   | [[wikipedia:Lucina (mythology)|Lucina]]
+  | Flowers
   |-
-  | colspan=2 | [[Elfnote Regina|Regina]]
+  | [[Elfnote Fortuna|Fortuna]]
+  | [[LIGHT]]
+  | style="background-color:#FF8" | Yellow
+  | [[wikipedia:Peony|Luna Fortuna]]
+  | [[wikipedia:Fortuna|Fortuna]]
+  | Moon
+  |-
+  | [[Elfnote Tinia|Tinia]]
+  | [[WATER]]
+  | style="background-color:#88F" | Blue
+  | ''[[wikipedia:Downingia yina|Downingia yina]]''
+  | [[wikipedia:Diana (mythology)|Diana]]
+  | Waves
+  |-
+  | [[Elfnote Regina|Regina]]
+  | [[WIND]]
   | style="background-color:#8F8" | Green
-  | ''[[wikipedia:Cypripedium reginae|Cypripedium reginae]]''
-  | -
+  | ''[[wikipedia:Strelitzia reginae|Strelitzia reginae]]''
+  | –
+  | Wind
   |}
 
   == Playstyle ==
-  "Elfnote" revolves around "[[Medius the Pure]]", [[Synchro Summon]]ing, and moving monsters to and from the center Main [[Monster Zone]]. Each of the [[Main Deck]] Elfnote monsters have specific effects based on whether they are in the center; their primary effects trigger while they are either in the center or (with "Elfnote Regina") Special Summoned there, and their secondary effects swap their position with the monster in the center.
-  {| class="wikitable" style="text-align: center"
-  ! Elfnote
-  ! Primary Effect
-  ! Center Zone Effect
-  |-
-  | [[Elfnote Lucina]] || Adds another "Elfnote" monster from your Deck to your hand.
-  || Returns one [[Level]] 6 or lower monster from your opponent's field to the hand.
-  |-
-  | [[Elfnote Tinia]] || Places an "Elfnote" [[Continuous Spell]] from your Deck face-up in your Spell/Trap Zone. || [[Banish]]es one random card from your opponent's [[hand]] until the [[End Phase]].
-  |-
-  | [[Elfnote Fortuna]] || Places an "Elfnote" [[Continuous Trap]] from your Deck face-up in your Spell/Trap Zone. || Returns one face-up [[Spell]]/[[Trap]] on the field to the hand.
-  |-
-  | [[Elfnote Regina]] || Special Summons an "Elfnote" monster from your Deck. || Instead of an effect while in the Center Main Monster Zone, adds itself from the GY to your hand if used as Synchro [[Material]].
-  |}
-  Because "Elfnote" only restricts the user into using Synchro monsters, most competitive Decks rely on ending with generic Synchro monsters (such as "[[Crystal Wing Synchro Dragon]]") alongside the interruptions provided by the Main Deck "Elfnote" monsters and their Continuous Trap "[[Elfnotes: Rhapsodia of Madness]]".
+  "Elfnote" revolves around "[[Medius the Pure]]", [[Synchro Summon]]ing, and moving monsters to and from the center Main [[Monster Zone]]. In particular, "Fortuna", "Lucina", and "Tinia" each have the ability to Special Summon themselves from the hand to that zone, as well as swap their position with the monster in the center while they are not already there.
 
-  Like the other "[[Power Patron]]"-related themes, "Elfnote" greatly benefits from the use of their associated "Power Patrons" in conjunction with "Medius the Pure". "Medius the Pure" can Special Summon "Elfnote Power Patron" from the Deck, then be used with the Power Patron to Synchro Summon a Level 5 or 8 Synchro monster. Because the Power Patron was used as Synchro Material, it can search any "Elfnote" card, which starts the primary "Elfnote" combo lines.
+  Because it only restricts the user into Synchro Monsters, most competitive builds rely on generic but powerful ones (such as "[[Crystal Wing Synchro Dragon]]") alongside the interruptions provided by the Main Deck "Elfnote" monsters and "[[Elfnotes: Rhapsodia of Madness|Rhapsodia of Madness]]".
+
+  Like the other "[[Power Patron]]"-related themes, "Elfnote" greatly benefits from the use of their associated "Power Patron" monsters in conjunction with "Medius the Pure". "Medius" can Special Summon "Elfnote Power Patron" from the Deck, then be used with it to Synchro Summon a Level 5 or 8 Synchro Monster, which triggers that monster's effect to search any "Elfnote" card, starting the Deck's main combo lines.
+
   === Recommended cards ===
   {{Decklist|Recommended cards
   <!--This is not an exact Decklist. Please do not add multiples or staples.-->
